@@ -1,0 +1,20 @@
+/* Jeju Citrus & Forest: 실제 검증 결과 위계. 개별 표/버튼의 기본 접근성을 보존한다. */
+#ecojeju-result-start{display:block;scroll-margin-top:4rem}
+.answer-heading{padding:12px 0 8px;max-width:1050px}
+.answer-kicker{font:600 11px SUIT,sans-serif;letter-spacing:.13em;color:#287458}
+.answer-heading h2{font:650 clamp(23px,2.3vw,34px)/1.45 SUITE,SUIT,sans-serif;color:#183F30;margin:10px 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.answer-state{display:inline-block;border-radius:999px;padding:6px 12px;background:#E9F1E7;color:#21543E;font:600 13px SUIT,sans-serif}
+.answer-state.limited,.answer-state.unsupported{background:#FFF0D9;color:#76490D}
+.execution-strip{display:flex;gap:12px 24px;flex-wrap:wrap;padding:12px 0;margin:2px 0 4px;border-bottom:1px solid #DCE6DA;color:#53665B;font:13px/1.7 SUIT,sans-serif}
+.execution-strip b{color:#263B33;margin-left:6px}
+.answer-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:18px 0 22px}
+.answer-card{background:#fff;border:1px solid #DCE6DA;border-radius:16px;padding:22px 24px;box-shadow:0 5px 20px #263b3305;border-top:3px solid #287458}
+.answer-card p{margin:0 0 8px;font:600 15px SUIT,sans-serif;color:#3F5D4B}
+.answer-card strong{font:650 clamp(34px,3.6vw,48px)/1.25 SUITE,SUIT,sans-serif;color:#183F30;font-variant-numeric:tabular-nums}
+.answer-unit{margin-left:8px;font:16px SUIT,sans-serif;color:#53665B}
+.answer-card small{display:block;margin-top:12px;font:13px/1.7 SUIT,sans-serif;color:#53665B;word-break:keep-all}
+.answer-insight{border-left:3px solid #CE770E;padding:7px 14px;margin:12px 0;font:16px/1.85 SUIT,sans-serif;color:#263B33;word-break:keep-all}
+.answer-sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:14px 0}
+.answer-sources article{border-radius:14px;background:#E9F1E7;border:1px solid #DCE6DA;padding:18px 20px;color:#263B33}
+.answer-sources p{margin:8px 0;font:14px/1.7 SUIT,sans-serif}.answer-sources small{font:13px/1.7 SUIT,sans-serif;color:#53665B}
+@media(max-width:600px){.answer-cards{grid-template-columns:1fr;gap:12px;margin:14px 0}.answer-card{padding:18px 20px}.execution-strip{flex-direction:column;gap:4px}.answer-heading h2{font-size:23px}.answer-insight{font-size:15px}.answer-sources{grid-template-columns:1fr}}

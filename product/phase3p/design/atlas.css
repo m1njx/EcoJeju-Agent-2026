@@ -1,0 +1,49 @@
+.st-key-ecojeju_shell {
+  max-width: var(--atlas-max-width); margin-inline: auto; color: var(--atlas-text-primary);
+  font-family: SUIT, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: var(--atlas-body-size); line-height: var(--atlas-body-line); font-synthesis: none;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.st-key-ecojeju_shell :is(h1,h2,h3) {
+  font-family: SUITE, SUIT, sans-serif; font-weight: 600; letter-spacing: -.025em;
+  color: var(--atlas-text-primary);
+}
+.st-key-atlas_header { position: relative; border-bottom: 1px solid var(--atlas-border); padding: 0 0 20px 56px; }
+.st-key-atlas_header h1 { font-size: 24px; line-height: 1.4; padding: 0; }
+.st-key-atlas_intro h2 { font-size: var(--atlas-display-size); line-height: var(--atlas-display-line); max-width: 20ch; padding-top: var(--atlas-space-4); }
+.st-key-atlas_question { background: var(--atlas-surface); border: 1px solid var(--atlas-control-border); border-radius: var(--atlas-panel-radius); padding: var(--atlas-space-24); }
+.st-key-atlas_question h3 { font-size: 22px; }
+.st-key-atlas_question form { border: 0; padding: 0; }
+.st-key-ecojeju_shell textarea { font-family: SUIT, sans-serif; font-size: var(--atlas-body-size); line-height: var(--atlas-body-line); border-radius: var(--atlas-input-radius); }
+.st-key-ecojeju_shell :is(button,[role="tab"]) { min-height: 48px; font-family: SUIT, sans-serif; }
+.st-key-ecojeju_shell :is(button,textarea,a,[role="tab"],summary):focus-visible { outline: 3px solid var(--atlas-focus); outline-offset: 3px; }
+.st-key-ecojeju_shell a { color: var(--atlas-brand-secondary); text-underline-offset: 4px; }
+.st-key-ecojeju_shell code { overflow-wrap: anywhere; }
+.st-key-ecojeju_shell [data-testid="stCaptionContainer"] { color: var(--atlas-text-secondary); font-size: 14px; }
+.st-key-ecojeju_shell [data-testid="stMetric"] { padding: 4px 0 16px; background: transparent; border: 0; border-radius: 0; }
+.st-key-ecojeju_shell [data-testid="stMetricValue"] { font-family: SUIT,sans-serif; font-weight: 600; font-variant-numeric: tabular-nums lining-nums; }
+.st-key-atlas_examples { margin-block: 8px 24px; }
+.st-key-atlas_source { border-left: 1px solid var(--atlas-border); padding-left: 24px; }
+.st-key-atlas_catalogue { border-block: 1px solid var(--atlas-border); margin-block: 24px; padding-block: 16px; }
+.eco-atlas-art { display: block; height: auto; max-width: 100%; }
+.eco-atlas-symbol { width: 40px; height: 40px; }
+.st-key-atlas_header .eco-atlas-symbol { position: absolute; left: 0; top: 4px; }
+.eco-atlas-oreum { width: 300px; margin: auto 0 12px auto; }
+.eco-atlas-basalt { width: 148px; margin: 16px 0; }
+.eco-atlas-coast { width: 180px; margin: 8px 0 16px auto; }
+.st-key-atlas_footer { border-top: 1px solid var(--atlas-border); padding-top: 16px; margin-top: 32px; }
+@media (max-width:1099px) {
+  .st-key-atlas_source { padding-left: 16px; }
+  .st-key-atlas_intro h2 { font-size: 34px; }
+}
+@media (max-width:767px) {
+  .st-key-atlas_hero_art { display: none; }
+  .st-key-atlas_intro h2 { font-size: 28px; }
+  .st-key-atlas_header h1 { font-size: 22px; }
+  .st-key-atlas_question { padding: 16px; }
+  .st-key-atlas_source { border-left: 0; border-top: 1px solid var(--atlas-border); padding: 20px 0 0; }
+  .st-key-ecojeju_shell [data-testid="stMetricValue"] { font-size: 28px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .st-key-ecojeju_shell { scroll-behavior: auto; }
+}
