@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">EcoJeju-Agent</title><desc id="desc">Jeju island inspired green and citrus project banner</desc>
+<rect width="1280" height="360" rx="28" fill="#f5f5e9"/>
+<path d="M0 273 C140 216 286 273 439 238 C589 206 706 249 837 216 C1001 174 1127 239 1280 199 V360 H0Z" fill="#d9e5ce"/>
+<path d="M0 313 C158 263 285 313 449 280 C589 252 710 299 880 256 C1039 217 1161 268 1280 231 V360 H0Z" fill="#a9c59c"/>
+<path d="M0 336 C164 305 305 340 457 317 C655 286 749 330 912 295 C1061 263 1165 301 1280 272 V360 H0Z" fill="#577e60"/>
+<circle cx="1045" cy="112" r="51" fill="#eea23a"/><circle cx="1045" cy="112" r="38" fill="#f5b751"/>
+<path d="M1044 61 C1048 42 1065 37 1078 39 C1074 54 1062 62 1044 61Z" fill="#477b50"/>
+<path d="M801 239 L915 139 L1029 239Z" fill="#608b6d"/><path d="M853 239 L929 177 L1004 239Z" fill="#4c775c"/>
+<text x="88" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" letter-spacing="4" fill="#66866a">JEJU DATA · TRUSTED INSIGHT</text>
+<text x="83" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="64" font-weight="750" fill="#204936">EcoJeju-Agent</text>
+<text x="88" y="218" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="22" fill="#54725b">Ask questions. Explore data. Find the evidence.</text>
+</svg>

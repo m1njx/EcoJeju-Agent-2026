@@ -1,4 +1,13 @@
-# EcoJeju-Agent
+<p align="center"><img src="assets/ecojeju-banner.svg" alt="EcoJeju-Agent — 제주 데이터와 근거를 연결하는 AI Agent" width="100%"></p>
+
+<h1 align="center">EcoJeju-Agent</h1>
+<p align="center"><strong>질문에서 시작해, 데이터와 근거까지.</strong><br>제주 생활폐기물 공공데이터 분석 AI Agent</p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&amp;logoColor=white">
+  <img alt="Agent" src="https://img.shields.io/badge/Agent-Tool%20Calling-4C8B62">
+  <img alt="Repository" src="https://img.shields.io/badge/Archive-Private-E09C37">
+</p>
 
 제주의 생활폐기물 배출시설과 관련 공개데이터를 자연어 질문으로 살펴보고, 계산 결과와 출처·기준 시점을 함께 확인할 수 있도록 개발한 데이터 분석 에이전트입니다.
 
@@ -6,11 +15,36 @@
 
 [개발 과정과 검증 이력](docs/DEVELOPMENT_HISTORY.md)에서 Phase 0부터 최종 제출 준비까지의 주요 결정, 실패, 수정 및 검증 범위를 확인할 수 있습니다.
 
+## 한눈에 보기
+
+| 항목 | 내용 |
+| --- | --- |
+| 프로젝트 | 제주 생활폐기물 배출시설 데이터 분석 Agent |
+| 대회 | 2026 제주 AI·빅데이터 활용 AI Agent 개발 챌린지 |
+| 인터페이스 | Streamlit 기반 질문·결과 화면 |
+| 실행 방식 | OFFLINE · MOCK_LIVE · 승인 기반 GPT LIVE |
+| 결과 | 수치·출처·기준일·Trace 및 5종 다운로드 |
+| 저장소 상태 | 데이터와 일부 배포 구성요소를 제외한 **비공개 보관 사본** |
+
+**문서 바로가기** · [개발 이력](docs/DEVELOPMENT_HISTORY.md) · [아키텍처](docs/ARCHITECTURE.md) · [데이터 출처](docs/DATA_SOURCES.md) · [검증 범위](docs/VALIDATION.md) · [로드맵](docs/ROADMAP.md)
+
+---
+
 ## 프로젝트 배경
 
 “내가 버린 쓰레기는 어디로 가고 어떻게 처리될까?”라는 질문에서 출발했습니다. 현재 확보한 데이터만으로 개별 쓰레기의 수거·운반·처리 경로를 추적할 수는 없으므로, 첫 단계로 **공식 배출시설 등록자료를 이해하고 분석하는 문제**에 집중했습니다.
 
 클린하우스는 주민이 생활폐기물을 분리 배출하는 시설입니다. 지자체별 자료는 기준일과 항목이 달라 숫자를 단순히 비교하면 오해가 생길 수 있습니다. EcoJeju-Agent는 질문에 맞는 자료와 지표를 선택하고, 계산 결과에 출처와 한계를 함께 표시하도록 설계했습니다.
+
+## 기술 스택
+
+| 영역 | 기술과 역할 |
+| --- | --- |
+| 언어·데이터 처리 | Python, pandas: 등록자료 조회·필터·집계 |
+| 제품 화면 | Streamlit: 질문 입력, 결과·표·다운로드 |
+| Agent | Tool Calling, 허용된 Source·Metric과 결과 검증 |
+| 모델 연동 | OpenAI Responses API: 승인된 LIVE 경로 |
+| 검증 | Python 테스트, 브라우저 검증, Manifest 및 SHA-256 |
 
 ## 주요 기능
 
@@ -28,17 +62,17 @@
 
 ## 처리 흐름
 
-```text
-사용자 질문
-   ↓
-질문 해석·지역/시점/지표 확인
-   ↓
-허용된 자료와 도구 선택 → 실제 데이터 조회·집계
-   ↓
-도구 결과와 완료 주장 검증
-   ↓
-결과·출처·기준일·제한 표시 → Trace·다운로드
+```mermaid
+flowchart LR
+    A["자연어 질문"] --> B["질문·지역·시점 해석"]
+    B --> C["Source / Metric 선택"]
+    C --> D["허용된 Tool 호출"]
+    D --> E["공식 데이터 조회·계산"]
+    E --> F["결과·완료 주장 검증"]
+    F --> G["화면 · 출처 · Trace"]
+    G --> H["다섯 종류 다운로드"]
 ```
+
 
 LIVE에서는 모델이 질문 해석과 허용된 Tool 선택에 참여하고, 데이터 값의 집계는 애플리케이션 도구가 수행하도록 구성했습니다. 데이터 정의와 기준일이 다른 결과는 동일한 의미의 수치인 것처럼 취급하지 않습니다.
 
@@ -67,7 +101,8 @@ product/
   requirements*.txt           기존 의존성 명세
   run_offline.py              기존 실행 진입점의 선별 사본
 delivery_reference/           Windows/macOS 런처·검증기 참고 사본
-docs/DEVELOPMENT_HISTORY.md   Phase별 작업과 검증 이력
+docs/                       아키텍처·데이터·검증·로드맵·개발 이력
+assets/ecojeju-banner.svg   프로젝트 소개 배너
 ```
 
 원본 프로젝트의 모든 디렉터리·자료·테스트·에셋을 옮긴 것은 아닙니다. `delivery_reference/` 런처도 원래 배포 ZIP의 구조와 Manifest를 전제로 하므로 이 저장소에서 곧바로 동작하는 공식 설치 방법으로 취급하지 마세요.
@@ -90,3 +125,7 @@ docs/DEVELOPMENT_HISTORY.md   Phase별 작업과 검증 이력
 ## 보안과 권리
 
 실제 API 키, 비공개 제출 ZIP, 데이터 원본, 원본 Git 이력과 내부 QA 로그는 저장소에 올리지 않았습니다. 코드와 문서는 개인 보관용으로 선별한 사본이며, 공개 재배포 권리와 제3자 라이선스 검토가 완료된 공개 릴리스가 아닙니다. 저장소를 공개로 전환하거나 별도 공개 라이선스를 부여하기 전에는 권리 범위와 보안을 다시 확인해야 합니다.
+
+---
+
+<p align="center"><strong>EcoJeju-Agent</strong><br>제주 데이터를 더 이해하기 쉬운 질문과 근거로 연결합니다.</p>
