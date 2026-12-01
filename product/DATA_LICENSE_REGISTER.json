@@ -1,0 +1,306 @@
+{
+  "sources": [
+    {
+      "dataset_id": "15056472",
+      "source_id": "portal:15056472:20240823:31b421793700",
+      "provider": "제주특별자치도 서귀포시",
+      "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+      "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+      "raw_files": [
+        {
+          "dataset_id": "15056472",
+          "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+          "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+          "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+          "size_bytes": 29760,
+          "measured_bytes": 29760
+        }
+      ],
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+        "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+      },
+      "license_observed": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "fixed_temporal_semantics": "2024기준/17행정지역",
+      "metric_ids": [
+        "A_BY_REGION",
+        "A_TOTAL",
+        "SOURCE_PARALLEL"
+      ],
+      "public_use_conditions": "공식 상세페이지 이용허락범위 제한 없음 재확인. 원본·가공·고정 API 스냅샷을 출처·시점·가공·제약 고지와 함께 포함. 인증키 제외. 제3자 권리 별도.",
+      "contest_eligibility": "ACCEPTED_BASED_ON_USER_PROVIDED_DACON_REPLY_20261116",
+      "hub_relationship": "필수 자료라고 주장하지 않음. 신규 허브 등록 관계 미확인",
+      "packaging_decision": "RC6_SCOPED_PUBLIC_SNAPSHOT_WITH_SOURCE_AND_TERMS; actual_submission_not_authorized",
+      "historical_contest_eligibility": "RIGHTS_UNVERIFIED_FOR_SUBMISSION; 기존 GO 결정 적용 밖"
+    },
+    {
+      "dataset_id": "15109194",
+      "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72",
+      "provider": "제주특별자치도 제주시",
+      "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+      "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+      "raw_files": [
+        {
+          "dataset_id": "15109194",
+          "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+          "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+          "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+          "size_bytes": 23904,
+          "measured_bytes": 23904
+        },
+        {
+          "dataset_id": "15109194",
+          "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+          "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+          "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+          "size_bytes": 3655,
+          "measured_bytes": 3655
+        }
+      ],
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+        "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+      },
+      "license_observed": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "fixed_temporal_semantics": "API취득/등록/설치 분리;현재명칭108/미확정8",
+      "metric_ids": [
+        "B_BY_REGION",
+        "B_HOURS",
+        "B_TOTAL"
+      ],
+      "public_use_conditions": "공식 상세페이지 이용허락범위 제한 없음 재확인. 원본·가공·고정 API 스냅샷을 출처·시점·가공·제약 고지와 함께 포함. 인증키 제외. 제3자 권리 별도.",
+      "contest_eligibility": "ACCEPTED_BASED_ON_USER_PROVIDED_DACON_REPLY_20261116",
+      "hub_relationship": "필수 자료라고 주장하지 않음. 신규 허브 등록 관계 미확인",
+      "packaging_decision": "RC6_SCOPED_PUBLIC_SNAPSHOT_WITH_SOURCE_AND_TERMS; actual_submission_not_authorized",
+      "historical_contest_eligibility": "RIGHTS_UNVERIFIED_FOR_SUBMISSION; 기존 GO 결정 적용 밖"
+    },
+    {
+      "dataset_id": "3033254",
+      "source_id": "portal:3033254:20261031:2131990dc79b",
+      "provider": "행정안전부",
+      "official_name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감",
+      "official_url": "https://www.data.go.kr/data/3033254/fileData.do",
+      "raw_files": [
+        {
+          "dataset_id": "3033254",
+          "filename": "jeju_admin_population_3033254_20261031.csv",
+          "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+          "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+          "size_bytes": 328837,
+          "measured_bytes": 328837
+        }
+      ],
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+        "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143"
+      },
+      "license_observed": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "fixed_temporal_semantics": "2026-10-31행정기관별재고인구43;과거경계UNVERIFIED",
+      "metric_ids": [
+        "C_POPULATION"
+      ],
+      "public_use_conditions": "공식 상세페이지 이용허락범위 제한 없음 재확인. 원본·가공·고정 API 스냅샷을 출처·시점·가공·제약 고지와 함께 포함. 인증키 제외. 제3자 권리 별도.",
+      "contest_eligibility": "ACCEPTED_BASED_ON_USER_PROVIDED_DACON_REPLY_20261116",
+      "hub_relationship": "필수 자료라고 주장하지 않음. 신규 허브 등록 관계 미확인",
+      "packaging_decision": "RC6_SCOPED_PUBLIC_SNAPSHOT_WITH_SOURCE_AND_TERMS; actual_submission_not_authorized",
+      "historical_contest_eligibility": "RIGHTS_UNVERIFIED_FOR_SUBMISSION; 기존 GO 결정 적용 밖"
+    }
+  ],
+  "approved_core": {
+    "core_candidate": {
+      "source_id": "portal:15110514:20251224:1ae1ab16de12",
+      "title": "제주특별자치도 제주시_클린하우스",
+      "official_detail_url": "https://www.data.go.kr/data/15110514/fileData.do",
+      "official_catalog_url": "https://www.data.go.kr/catalog/15110514/fileData.json",
+      "portal_id": "15110514",
+      "provider": "제주특별자치도 제주시",
+      "declared_version_label": "20251224",
+      "declared_metadata_modified": "2026-08-03",
+      "actual_reference_date": null,
+      "hub_relationship": {
+        "hub_id": 1335,
+        "link_id_in_snapshot": 643,
+        "target_url_in_snapshot": "https://www.data.go.kr/data/15110514/fileData.do",
+        "relationship": "dataLink + separate historical fileInfo; do not assert LINK-only delivery",
+        "status": "PASS_CURRENT_PRIMARY_LINK",
+        "evidence_path": "phase0/codex/phase07/handoff_validation/official_link_evidence.json",
+        "json_pointer": "/hub/target_url",
+        "peer_reported_hub_detail_url": "https://jejudatahub.net/data/view/1335",
+        "canonical_hub_url_confirmed": true,
+        "snapshot_vs_live": "Current normal native UI observed. Displayed collection period still 2022.",
+        "canonical_detail_url": "https://jejudatahub.net/data/view/data/1335"
+      },
+      "download": {
+        "public_entry_url": "https://www.data.go.kr/data/15110514/fileData.do",
+        "normal_method": "사용자가 공식 포털에서 정상 다운로드 후 격리폴더에 저장했다고 명시",
+        "public_payload_url": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003690054&fileDetailSn=1&dataNm=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%EC%A0%9C%EC%A3%BC%EC%8B%9C_%ED%81%B4%EB%A6%B0%ED%95%98%EC%9A%B0%EC%8A%A4_20251224",
+        "payload_http_status": null,
+        "payload_headers": null,
+        "acquired_at": "2026-11-11T22:35:01.563343+09:00",
+        "local_path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+        "quarantine_directory": "phase0/codex/phase07/quarantine/",
+        "effect": "PASS_MANUAL_ACQUISITION",
+        "phase07_repeated_browser_clicks": 0,
+        "unknown_endpoint_called": false,
+        "acquired_at_basis": "macOS DownloadedDate, corroborated by filesystem times; not signed server time",
+        "source_attestation": "user message + Safari origin/referrer metadata + official live catalog",
+        "unchanged_local_path": true
+      },
+      "file": {
+        "size_bytes": 154374,
+        "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+        "encoding": "CP949 strict-compatible; EUC-KR compatible also tested",
+        "rows": 1294,
+        "column_count": 15,
+        "actual_schema": [
+          "읍면동 명",
+          "도로명 주소",
+          "단지 명",
+          "위도 좌표",
+          "경도 좌표",
+          "종량제 수거함 수",
+          "재활용 수거함 수",
+          "유리병 수거함 수",
+          "스티로폼 수거함 수",
+          "폐기 건전지 수거함 수",
+          "폐기 형광등 수거함 수",
+          "음식물 수거함 수",
+          "음식물 계량 수거함 수",
+          "CCTV 설치 수",
+          "등록 일시"
+        ],
+        "row_unit": "public inventory listing record; physical facility uniqueness unproven",
+        "whole_or_sample": "normal full public distribution file; 1294 matches official declared rows; no guarantee of complete current geographic census",
+        "declared_rows_from_phase06_ui": 1294,
+        "declared_columns_not_actual_schema": [
+          "읍면동 명",
+          "도로명 주소",
+          "단지 명",
+          "위도 좌표",
+          "경도 좌표",
+          "종량제 수거함 수",
+          "재활용 수거함 수",
+          "유리병 수거함 수",
+          "스티로폼 수거함 수",
+          "폐기 건전지 수거함 수",
+          "폐기 형광등 수거함 수",
+          "음식물 수거함 수",
+          "음식물 계량 수거함 수",
+          "CCTV 설치 수",
+          "등록 일시"
+        ],
+        "filename_exact": "제주특별자치도 제주시_클린하우스_20251224.csv",
+        "filename_display_nfc": "제주특별자치도 제주시_클린하우스_20251224.csv",
+        "filename_normalization": "NFD preserved; display only NFC",
+        "bytes_preserved_during_validation": true
+      },
+      "rights": {
+        "license_current_catalog": "이용허락범위 제한 없음",
+        "is_free": true,
+        "rights_status": "PASS_PUBLIC_PORTAL_USE_AND_CONTEST_APPLICATION",
+        "license_url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+        "api_key_required_for_file": "Phase0.6 공식 UI: 불필요; 변환API는 별도 신청과 구별",
+        "zip_inclusion": "OPTIONAL_PERMITTED_WITH_SOURCE_TERMS_AND_USAGE_DISCLOSURE; 미제출",
+        "unrestricted_internet_upload_performed": false,
+        "contest_eligibility_status": "ACCEPTED_BASED_ON_USER_PROVIDED_DACON_REPLY",
+        "confidential_catalog_excluded": true
+      },
+      "supplier_checksum": {
+        "status": "NOT_OBSERVED_IN_VIEWED_SOURCES",
+        "published_value": null,
+        "required_for_eligibility_by_project_AF": false,
+        "absence_is_automatic_failure": false,
+        "acceptable_alternative_evidence": [
+          "공식 HTTPS 상세·dataset ID·제공판·라이선스 기록",
+          "공식 다운로드 버튼에서 실제 저장 완료까지의 최소 경로 기록(인증정보 제외)",
+          "원본 파일명·취득시각·크기·로컬SHA256·실제 헤더·기준일 대조",
+          "정상 공개 LINK 계보 또는 적용 가능한 운영진 답변",
+          "불변 원본 보관과 실제 분석 재현"
+        ],
+        "claim_limit": "공급자 서명/checksum 검증을 수행했다고 표현하지 않음"
+      },
+      "gates_AF": {
+        "A": {
+          "condition": "공식 출처 확인",
+          "status": "PASS",
+          "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+          "prior_status": "PASS",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/official_link_evidence.json"
+          ]
+        },
+        "B": {
+          "condition": "허용된 방식의 데이터 확보",
+          "status": "PASS",
+          "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+          "prior_status": "PASS",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/acquisition"
+          ]
+        },
+        "C": {
+          "condition": "파일 무결성 및 파싱 검증",
+          "status": "PASS",
+          "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+          "prior_status": "PASS",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/input"
+          ]
+        },
+        "D": {
+          "condition": "이용조건과 제출 범위 확인",
+          "status": "PASS",
+          "basis": "사용자 전달 운영진 답변 1·2·3: LINK 원출처 인정, 같은 기관 최신판 사용, 공개 CSV ZIP 선택 포함. 공개 포털 제한 없는 이용조건 재확인.",
+          "prior_status": "UNKNOWN",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/official_link_evidence.json#/contest"
+          ]
+        },
+        "E": {
+          "condition": "실제 분석에 필요한 컬럼 존재",
+          "status": "PASS",
+          "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+          "prior_status": "PASS",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/input/columns"
+          ]
+        },
+        "F": {
+          "condition": "실제 데이터 기반 분석 재현 성공",
+          "status": "PASS",
+          "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+          "prior_status": "PASS",
+          "prior_evidence": [
+            "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/questions"
+          ]
+        }
+      },
+      "reference_date_semantics": "등록 일시 전 행 값은2025-12-24. 현장 관측 기준일/현재 운영 상태는 별도 확인 필요.",
+      "actual_registered_date": "2025-12-24",
+      "approval_status": "APPROVED_FOR_SCOPED_CONTEST_DATA_USE"
+    },
+    "rc2_packaging_note": "런타임 필드만 추출한 상대 경로 view. 원본 승인 범위는 기존 CSV1종이며 신규3종 GO를 의미하지 않는다.",
+    "rc6_packaging_note": "제주시 고정 CSV GO 이력 유지. 보조3종의 이번 제출용 판단은 별도 사용자 전달11월16일 회신 및 공식포털 이용조건으로 구분한다. 기존 RC 원문은 수정하지 않았다."
+  },
+  "official_web_checked": "2026-11-16",
+  "submission_readiness": "NOT_READY_PENDING_INDEPENDENT_RELEASE_GATES",
+  "latest_organizer_reply": {
+    "basis": "사용자의 Phase7 지시문에 전달된2026-11-16 회신 요지",
+    "original_url": null,
+    "original_id": null,
+    "original_independently_verified": false,
+    "scope": "LINK필수자료/공식제공처/보조3종/허용조건하원본가공스냅샷ZIP포함/별도사전등록불필요/인증키제외"
+  }
+}

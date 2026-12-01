@@ -1,0 +1,4486 @@
+{
+  "target": "Windows11 26H2 / Python3.12 x64",
+  "windows_runtime": "NOT_VERIFIED",
+  "wheels": 36,
+  "candidates": 111,
+  "classification_counts": {
+    "WORKFLOW_OBSERVED_MAC_EQUIVALENT": 56,
+    "OPTIONAL_OR_NOT_OBSERVED": 48,
+    "STATIC_PE_DEPENDENCY": 7
+  },
+  "files": [
+    {
+      "wheel": "protobuf-5.29.6-cp310-abi3-win_amd64.whl",
+      "path": "google/_upb/_message.pyd",
+      "bytes": 713789,
+      "sha256": "7aaa8768a82f1db61db2f35cea218b240767f8679a111f7cbae638517f5fe773",
+      "module": "google._upb._message",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "python3.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/google/_upb/_message.pyd"
+    },
+    {
+      "wheel": "markupsafe-3.0.3-cp312-cp312-win_amd64.whl",
+      "path": "markupsafe/_speedups.cp312-win_amd64.pyd",
+      "bytes": 13312,
+      "sha256": "6107cd12e027357194947a9e4881aecf468790d2cb6ef4dd6ec77f5736232098",
+      "module": "markupsafe._speedups",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/markupsafe/_speedups.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+      "bytes": 276480,
+      "sha256": "54b069449cac27dbd4408757571377d483ab497a1e1e0886f89f85a72a5471c3",
+      "module": "numpy.fft._pocketfft_umath",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/linalg/lapack_lite.cp312-win_amd64.pyd",
+      "bytes": 18944,
+      "sha256": "a194e257d0f986f7e3d75192607ba8012d807de94ea98a927df03f0e6184deda",
+      "module": "numpy.linalg.lapack_lite",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/linalg/lapack_lite.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "bytes": 112128,
+      "sha256": "1508bb16bcae43315caf62ccad94fc70f43fd2d179b405d37542bfee67129b7f",
+      "module": "numpy.linalg._umath_linalg",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/linalg/_umath_linalg.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "bytes": 157696,
+      "sha256": "631275061fc175772e4dea95ca4473119591d3f621d2b29bcfcd3560ca0d8452",
+      "module": "numpy.random.bit_generator",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/bit_generator.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "bytes": 488960,
+      "sha256": "d1e41fa9f3632345be2e25fff11e30d26688144c67565b34cc227ffd1fc15dcc",
+      "module": "numpy.random.mtrand",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/mtrand.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "bytes": 207360,
+      "sha256": "37df3a229a556a2327ada922605c56ae8d673b3dec3395f168bdfb46f292de37",
+      "module": "numpy.random._bounded_integers",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_bounded_integers.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_common.cp312-win_amd64.pyd",
+      "bytes": 166912,
+      "sha256": "7e10ab41bf7d4e06c9c688897ef8453a111e72bec9f2b16196f052669b0868a0",
+      "module": "numpy.random._common",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_common.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "bytes": 585216,
+      "sha256": "ac5d12a62cf391f33ac0803136213981ff6c6404669daffc2126948c8691d123",
+      "module": "numpy.random._generator",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_generator.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "bytes": 83968,
+      "sha256": "69c1b58b307273339efd6d4230e42abe383ce79846d64f7ac2af14281a692483",
+      "module": "numpy.random._mt19937",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_mt19937.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "bytes": 94720,
+      "sha256": "9ba630844807efa60b047831415ded69c6e834579849bb14e7a521217cd0ead2",
+      "module": "numpy.random._pcg64",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_pcg64.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "bytes": 78336,
+      "sha256": "d1122bb729d620e915a4e05e1144100c1192fa2a32c99d033856cb02abb30461",
+      "module": "numpy.random._philox",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_philox.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "bytes": 59904,
+      "sha256": "cc53b9589420a3896c0aec64e3a02f3c67df1a3e1f6f41d2f59c9781281311d2",
+      "module": "numpy.random._sfc64",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/random/_sfc64.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+      "bytes": 65536,
+      "sha256": "665129f0c1de18e84eda3aeb84eb25af412c5f44aa2e4365be6ab3f6610e6331",
+      "module": "numpy._core._multiarray_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_multiarray_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "bytes": 3710464,
+      "sha256": "be486c4cc6af57b19e990d6de41508736675908fc68042c61f8cedb618c0d6ca",
+      "module": "numpy._core._multiarray_umath",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_multiarray_umath.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_operand_flag_tests.cp312-win_amd64.pyd",
+      "bytes": 12288,
+      "sha256": "cbbd092aeb92d8b5acc0717a18403e206f299b0dabdd13a521bfd94ca863a433",
+      "module": "numpy._core._operand_flag_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_operand_flag_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_rational_tests.cp312-win_amd64.pyd",
+      "bytes": 39936,
+      "sha256": "4a3493f8a8df926a2cd93e93a0e81652fa748fbf84fdda6097c7cbffefc6446a",
+      "module": "numpy._core._rational_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_rational_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_simd.cp312-win_amd64.pyd",
+      "bytes": 832000,
+      "sha256": "97a78ab8ac757d1729762392aa96d029d82fa335722c0851a473f3d511917fd8",
+      "module": "numpy._core._simd",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_simd.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_struct_ufunc_tests.cp312-win_amd64.pyd",
+      "bytes": 14336,
+      "sha256": "2ed0e678b79fb34c57911df53f1c26d2f9061ec572ac4f24f5f90f95a7e646a2",
+      "module": "numpy._core._struct_ufunc_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_struct_ufunc_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy/_core/_umath_tests.cp312-win_amd64.pyd",
+      "bytes": 33280,
+      "sha256": "3b496908610c422216ceced9f26ed159dc9fac4924b1027af8d519f95f96f2d3",
+      "module": "numpy._core._umath_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy/_core/_umath_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "bytes": 20404736,
+      "sha256": "74a408729250596b0973e69fdd954eea07a70ff527a1dbaccf9ae21247b80377",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll"
+    },
+    {
+      "wheel": "numpy-2.4.2-cp312-cp312-win_amd64.whl",
+      "path": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "bytes": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+    },
+    {
+      "wheel": "tornado-6.5.4-cp39-abi3-win_amd64.whl",
+      "path": "tornado/speedups.pyd",
+      "bytes": 11264,
+      "sha256": "3821348d314d1b0cefa2ae2876cbd1e3ae72b34ea06aa28de90bdcb1da2b8d7f",
+      "module": "tornado.speedups",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python3.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/tornado/speedups.pyd"
+    },
+    {
+      "wheel": "rpds_py-0.30.0-cp312-cp312-win_amd64.whl",
+      "path": "rpds/rpds.cp312-win_amd64.pyd",
+      "bytes": 628224,
+      "sha256": "68ee8e02e31d0c1536b76410ed67b3016e4d089fe066c5df6f60b15412b4dd66",
+      "module": "rpds.rpds",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "bcryptprimitives.dll",
+        "ntdll.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/rpds/rpds.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow.dll",
+      "bytes": 22473216,
+      "sha256": "af6c95156d6128015dc70e131fe7e87c896d077bc7b2bea25333883709d9a66f",
+      "module": null,
+      "pe_imports": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "SHELL32.dll",
+        "Secur32.dll",
+        "USERENV.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "VERSION.dll",
+        "WINHTTP.dll",
+        "WININET.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "dbghelp.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "ncrypt.dll",
+        "ole32.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: pyarrow/_compute.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_acero.dll",
+      "bytes": 1208320,
+      "sha256": "8c95412a9aea32a2439912cf09d2ce0d1e4f9f56deb4a04cb734336dda8b16d0",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_compute.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_acero.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_compute.dll",
+      "bytes": 9241088,
+      "sha256": "4375e773f4dfc1474bd1f2006c16515f8ce37dc9d3edcc219e7ccb721b0d2ff1",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "arrow.dll",
+        "dbghelp.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: pyarrow/_compute.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_compute.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_dataset.dll",
+      "bytes": 1306624,
+      "sha256": "ae3facc22f6455fa1a12f7361702bb2d9c2dc94b190a45c5ff470811fbb2657a",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_acero.dll",
+        "arrow_compute.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "parquet.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_dataset.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_flight.dll",
+      "bytes": 13401088,
+      "sha256": "9ee1364edfd57a57101a36f0a763c5f94216740c3ca02eca57a64a1dff983b91",
+      "module": null,
+      "pe_imports": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "WS2_32.dll",
+        "WSOCK32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "arrow.dll",
+        "bcrypt.dll",
+        "dbghelp.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_flight.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_python.dll",
+      "bytes": 1169920,
+      "sha256": "99181257748d54936b6424309c410a6b80c1c106d15b5ab70bdc00843a75a099",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_compute.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: pyarrow/_compute.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_python.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_python_flight.dll",
+      "bytes": 64512,
+      "sha256": "2ae047b533fa01bb84b7112576690e7d01e62fa6cb4061dbc38515202e98a0f5",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_flight.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_python_flight.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_python_parquet_encryption.dll",
+      "bytes": 32256,
+      "sha256": "546a23015dcffe497d98d4f5c80325af3394f2f880df13f8a516ddc726c0b24a",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "parquet.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_python_parquet_encryption.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/arrow_substrait.dll",
+      "bytes": 2692608,
+      "sha256": "9b9840e4b12859e6d039c9b1a98a91b3b2ead9e279bd372b8f82e7d885dd47a5",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_acero.dll",
+        "arrow_dataset.dll",
+        "dbghelp.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/arrow_substrait.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/lib.cp312-win_amd64.pyd",
+      "bytes": 3908096,
+      "sha256": "fff1c0225d6be9b29fa5a852612e9647ee2980a9e1e203f56b99cdd7cbfec304",
+      "module": "pyarrow.lib",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/lib.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/parquet.dll",
+      "bytes": 6689792,
+      "sha256": "edb4dd372ab7e5906bd16b4ba22d63444cf195e27250c3520b1d657e9316a73f",
+      "module": null,
+      "pe_imports": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "arrow.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/parquet.dll"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_acero.cp312-win_amd64.pyd",
+      "bytes": 193536,
+      "sha256": "27506be726ceb32e124e5fadd4948bfe7639837a5573ebb3cbf09722060b6388",
+      "module": "pyarrow._acero",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_acero.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_acero.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "bytes": 819200,
+      "sha256": "6b74c7de1ab878f0d266520a83d104cd4623fdef0f3dd30ce9370a8a901aa42b",
+      "module": "pyarrow._compute",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_compute.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_compute.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_csv.cp312-win_amd64.pyd",
+      "bytes": 260096,
+      "sha256": "fcaa52e5e0108c9e954d3285e83992b2aa5f9ef8fe946feb0bd64551be56ae03",
+      "module": "pyarrow._csv",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_csv.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_dataset.cp312-win_amd64.pyd",
+      "bytes": 727552,
+      "sha256": "ba6736a3ffda91d953fd3628d684a7804b9827d37c52ef80e23d5d566473c671",
+      "module": "pyarrow._dataset",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_dataset.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_dataset.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_dataset_orc.cp312-win_amd64.pyd",
+      "bytes": 69120,
+      "sha256": "a55ecb43f80e9df5a078ea336b28079c76a864e51a3fd887273ae886d7e7110b",
+      "module": "pyarrow._dataset_orc",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow_dataset.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_dataset_orc.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_dataset_parquet.cp312-win_amd64.pyd",
+      "bytes": 266240,
+      "sha256": "5738b015f7a8624145e0c71e7780a8a480a9d479a536a54657900927b8f53aec",
+      "module": "pyarrow._dataset_parquet",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_dataset.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_dataset_parquet.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_dataset_parquet_encryption.cp312-win_amd64.pyd",
+      "bytes": 94208,
+      "sha256": "3d6b8809ffe914635e35db5d9ed1ef083a82924cc881977794c0242801bf044e",
+      "module": "pyarrow._dataset_parquet_encryption",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow_dataset.dll",
+        "parquet.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_dataset_parquet_encryption.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_feather.cp312-win_amd64.pyd",
+      "bytes": 78336,
+      "sha256": "82867ea3f9ef579fee40732bc63b5f8a15f40b6cf304605b4a82df7528c375b3",
+      "module": "pyarrow._feather",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_feather.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_flight.cp312-win_amd64.pyd",
+      "bytes": 892928,
+      "sha256": "48384d3df6cbe80afaffeca96bd84e8331f6fe15dfb8cb6b4b244f7004f27c8b",
+      "module": "pyarrow._flight",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_flight.dll",
+        "arrow_python.dll",
+        "arrow_python_flight.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_flight.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_fs.cp312-win_amd64.pyd",
+      "bytes": 320512,
+      "sha256": "a4424b31ace7eaaa6eabd2b94158191b52913e2ea48dfb264bdbb6a0c5536c90",
+      "module": "pyarrow._fs",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_fs.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_gcsfs.cp312-win_amd64.pyd",
+      "bytes": 94720,
+      "sha256": "08d8ada09c90a98c191988e07ab04d2dd0679ed195a5ca0b08e89c46549a5d4e",
+      "module": "pyarrow._gcsfs",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_gcsfs.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_hdfs.cp312-win_amd64.pyd",
+      "bytes": 92160,
+      "sha256": "aa3ff733d7a211a35bbae0cb1b46b8aabdaa7990b8e4e9fed5c4fda9c34d1217",
+      "module": "pyarrow._hdfs",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_hdfs.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_json.cp312-win_amd64.pyd",
+      "bytes": 99840,
+      "sha256": "ed16713c59d70fdf4f17fa3cdc92b54e5c4cd4a8d73248ebf54fa600b875b57c",
+      "module": "pyarrow._json",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_json.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_orc.cp312-win_amd64.pyd",
+      "bytes": 141312,
+      "sha256": "07defa201ef82772894e4eb852ec64cf8a0c3bef81330d921b86daf2ac2c71c6",
+      "module": "pyarrow._orc",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_orc.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_parquet.cp312-win_amd64.pyd",
+      "bytes": 411648,
+      "sha256": "fe162f32821e8af078ea1479f678a2a726c2d97d888d229d6b72aef3c98b78cc",
+      "module": "pyarrow._parquet",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "parquet.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_parquet.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_parquet_encryption.cp312-win_amd64.pyd",
+      "bytes": 226304,
+      "sha256": "51daf03af539dda145d6472f307ee21508b6bbca988fe4d1ca3e2574c039cbb4",
+      "module": "pyarrow._parquet_encryption",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "arrow_python_parquet_encryption.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "parquet.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_parquet_encryption.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_pyarrow_cpp_tests.cp312-win_amd64.pyd",
+      "bytes": 72192,
+      "sha256": "035f8997c4d59ee194f6e29056340365e5642dbb5e68186ce54b478b8684e66d",
+      "module": "pyarrow._pyarrow_cpp_tests",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_pyarrow_cpp_tests.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_s3fs.cp312-win_amd64.pyd",
+      "bytes": 136704,
+      "sha256": "74b9dd5bac3191b61454c70a9eb2e846cd191d89bc997ce11d5c1423afe55ee9",
+      "module": "pyarrow._s3fs",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_python.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_s3fs.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow/_substrait.cp312-win_amd64.pyd",
+      "bytes": 147968,
+      "sha256": "9cf8d011f73e4c40a469136e5f06a0f329ecc3f131fa525d254e0c9ca47cdaf7",
+      "module": "pyarrow._substrait",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "arrow.dll",
+        "arrow_acero.dll",
+        "arrow_python.dll",
+        "arrow_substrait.dll",
+        "msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow/_substrait.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pyarrow-23.0.0-cp312-cp312-win_amd64.whl",
+      "path": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "bytes": 557704,
+      "sha256": "173e0efa998dc33612e518408bfd190c1cef6875db611aca2e05f17d946487bf",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: pyarrow/_compute.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_avif.cp312-win_amd64.pyd",
+      "bytes": 7834112,
+      "sha256": "cffe39c00f3e6b0413b75e1af040f3ce78ff285cbee43e190b0d31b226ed6cfe",
+      "module": "PIL._avif",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_avif.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imaging.cp312-win_amd64.pyd",
+      "bytes": 2588160,
+      "sha256": "743c7c051b47d60a6bba4b3537e564f1f2e745e342e7351cab5fbe2d0bb96594",
+      "module": "PIL._imaging",
+      "pe_imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imaging.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imagingcms.cp312-win_amd64.pyd",
+      "bytes": 269824,
+      "sha256": "37b041bb3825b57058409f2efdb06e3c2277a1453341517c67227bb954f6b58b",
+      "module": "PIL._imagingcms",
+      "pe_imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imagingcms.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imagingft.cp312-win_amd64.pyd",
+      "bytes": 2170368,
+      "sha256": "49cac633aff7c10037c096c03dabc42efb574b89088ccef1538f2d19833be617",
+      "module": "PIL._imagingft",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imagingft.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imagingmath.cp312-win_amd64.pyd",
+      "bytes": 25088,
+      "sha256": "fad420b8ee80f83f6ed0e7086adbb51914a15ed410707a5ac44649d5186f2d6b",
+      "module": "PIL._imagingmath",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imagingmath.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imagingmorph.cp312-win_amd64.pyd",
+      "bytes": 13824,
+      "sha256": "6af0549a1c4e4a6561012a0cee3495fc0edeade6a40cea54581d79adca87d105",
+      "module": "PIL._imagingmorph",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imagingmorph.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_imagingtk.cp312-win_amd64.pyd",
+      "bytes": 14848,
+      "sha256": "516fb8d72d95b6faee76cefe65a9afc2fecc997b3dcc6df1777b3cb4bded1bf8",
+      "module": "PIL._imagingtk",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "PSAPI.DLL",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_imagingtk.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pillow-12.1.1-cp312-cp312-win_amd64.whl",
+      "path": "PIL/_webp.cp312-win_amd64.pyd",
+      "bytes": 410112,
+      "sha256": "1d62fc8cd51d4ef310e497e31b122da6c5f7722a28ab916c84ae6d683c03f68a",
+      "module": "PIL._webp",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/PIL/_webp.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "bytes": 1701888,
+      "sha256": "4197e9c08fccbf69dddea0f8ec55b9e714486a20d650cb111c0387d3621171c5",
+      "module": "pandas._libs.algos",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/algos.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/arrays.cp312-win_amd64.pyd",
+      "bytes": 92672,
+      "sha256": "46e4c97ec42ffb9129643639ac2d7314ff8a683d3b67a7149f5c3264f9198a70",
+      "module": "pandas._libs.arrays",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/arrays.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/byteswap.cp312-win_amd64.pyd",
+      "bytes": 43520,
+      "sha256": "3b6827ecc6b961a32fdb347ad9518b855199fa6b8fdb60e41c7cec6e25a13ad9",
+      "module": "pandas._libs.byteswap",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/byteswap.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "bytes": 2021888,
+      "sha256": "458dbcd4ce3200e41a9ad9510f7d2182fa61fe366d4e63936bafa9f76cefaf96",
+      "module": "pandas._libs.groupby",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/groupby.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "bytes": 156160,
+      "sha256": "f6f07557cb24b9ffccd73f764386397621d6dcc35603d60f385ec0a64f18bdeb",
+      "module": "pandas._libs.hashing",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/hashing.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "bytes": 1756672,
+      "sha256": "c5e96de686ce166e4e971171206abdf74448d3fe50b9aa4192d9915988eab0ae",
+      "module": "pandas._libs.hashtable",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/hashtable.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "bytes": 677376,
+      "sha256": "b0d97c44062ba2c6c35482580e8b7859aa38862512770ad03b47d30081ed47f3",
+      "module": "pandas._libs.index",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/index.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/indexing.cp312-win_amd64.pyd",
+      "bytes": 52224,
+      "sha256": "3a6a4b5ac800eff850ddf95f51934d7669f6fa161992686128569f13ec794b97",
+      "module": "pandas._libs.indexing",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/indexing.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "bytes": 301568,
+      "sha256": "bd8140062d5e7318ec2d0caafbfddd4d1a5e8b95b18029fe33ec630ca88f815c",
+      "module": "pandas._libs.internals",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/internals.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "bytes": 1030144,
+      "sha256": "7381225e70ade686e4bfa566c9a5ce0503900f4c81a65910554f258d9a4d2e83",
+      "module": "pandas._libs.interval",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/interval.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "bytes": 1027584,
+      "sha256": "160cb8b02bb3a3a58e27851a45fb68cfe0d1b8a81443765f77085fe83a8a9584",
+      "module": "pandas._libs.join",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/join.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "bytes": 51200,
+      "sha256": "fe57388a5260a151bd60bfce1754025d2c8119a002bf3c254fe87bfe9b133a37",
+      "module": "pandas._libs.json",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/json.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "bytes": 629248,
+      "sha256": "bf91214d5fc0ec6ee2958b1768d4fc1b2e08175dc8e43df87406f28c9398042b",
+      "module": "pandas._libs.lib",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/lib.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/missing.cp312-win_amd64.pyd",
+      "bytes": 157184,
+      "sha256": "12a5d2691a0a8e1dc650715e9e05212b825c0640620288a1f6f40712d1d815d9",
+      "module": "pandas._libs.missing",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/missing.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "bytes": 192000,
+      "sha256": "2361e5ef42eacbceb903362996546a463e07f0b81eb93ea7b330b41a9ade0bf4",
+      "module": "pandas._libs.ops",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/ops.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+      "bytes": 47104,
+      "sha256": "7b846f7359084a0d70c4e21b498f8b7b152c5ccab2688c62ddd69bff43f34f03",
+      "module": "pandas._libs.ops_dispatch",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/ops_dispatch.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "bytes": 32256,
+      "sha256": "ab7b5d287f565a4119a256405a34b9dc72dd1fa22c21fa49f454adbce4460343",
+      "module": "pandas._libs.pandas_datetime",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/pandas_datetime.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "bytes": 29696,
+      "sha256": "081e88ac42e2e9a445834ea7123e45a0fce1948b03d99cde67816e92ad1c4715",
+      "module": "pandas._libs.pandas_parser",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/pandas_parser.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "bytes": 357888,
+      "sha256": "e615e5bfd16405f305d3f411cb529273664a8e3e1265383380b89cc4f0162eca",
+      "module": "pandas._libs.parsers",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/parsers.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/properties.cp312-win_amd64.pyd",
+      "bytes": 64000,
+      "sha256": "210dbcb140ee829de00562f2602b19120c2c9671f305148cde9f86a7f1464118",
+      "module": "pandas._libs.properties",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/properties.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "bytes": 229376,
+      "sha256": "530993c9eab7a38bb56b678521711d956875abfe7fd67689946bba6f3d59bab4",
+      "module": "pandas._libs.reshape",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/reshape.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/sas.cp312-win_amd64.pyd",
+      "bytes": 188416,
+      "sha256": "6b3d3859fb97def4f01515ce7d8a53bd68b58e373efafc870d9495a2849b8ab9",
+      "module": "pandas._libs.sas",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/sas.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "bytes": 746496,
+      "sha256": "dd8b19f2edf2c919635ad75450b5f809e5b988f5c1664bb2f0deccb9e65a5c48",
+      "module": "pandas._libs.sparse",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/sparse.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/testing.cp312-win_amd64.pyd",
+      "bytes": 80896,
+      "sha256": "4d3f32f825773c7f7e33187d908a6e60da808d2e75306581d0489d8a4e3fcbc0",
+      "module": "pandas._libs.testing",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/testing.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "bytes": 240640,
+      "sha256": "9d41cf429cbbb9925410d6ffd8a889e2c01adfd41d0d2723e762f1d6d3b30bab",
+      "module": "pandas._libs.tslib",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslib.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "bytes": 185344,
+      "sha256": "870e4b32f461871a8c5841d02e3d1c44cfebb46c92e430b2600f6dcfef42083e",
+      "module": "pandas._libs.writers",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/writers.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+      "bytes": 47616,
+      "sha256": "8f961dc2506a6004d5aea31fca27e2e27082040531ed4165b34fa69848d9a711",
+      "module": "pandas._libs.tslibs.base",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/base.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+      "bytes": 61952,
+      "sha256": "77fc46603f71793059b09528ddab5e9a9525bbfeb46f6d01aac8dfe85e7a4eae",
+      "module": "pandas._libs.tslibs.ccalendar",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "bytes": 215552,
+      "sha256": "dd9694be274a68509d6f3a1bacc313dc92cd022587fde95a6f3764ec5a77b0be",
+      "module": "pandas._libs.tslibs.conversion",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+      "bytes": 145408,
+      "sha256": "00e56b11263f9e75d34372f680e02d47d96c481be3ebe92f48b4a481f4c9d159",
+      "module": "pandas._libs.tslibs.dtypes",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "bytes": 257536,
+      "sha256": "85ba6ed9f0a55bf80a681265a0159efeca9c45e2f8dc02a1e41a8871026d1364",
+      "module": "pandas._libs.tslibs.fields",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/fields.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+      "bytes": 187392,
+      "sha256": "8436535416b477b60de1837c035fec4165d36e352a1af33eb82ff59d32beeb47",
+      "module": "pandas._libs.tslibs.nattype",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+      "bytes": 107008,
+      "sha256": "0225c3c8bc947436f967ea40374d183e831ca061cd932b74ddb3228e6c8303e2",
+      "module": "pandas._libs.tslibs.np_datetime",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+      "bytes": 779776,
+      "sha256": "6e8ac37b69d6b0ed9294895a8bfce9324c94c6b7e4997fa81be0d2923066d945",
+      "module": "pandas._libs.tslibs.offsets",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "bytes": 299520,
+      "sha256": "57ec1bb05a20867cec1fe8f98248a5f6de983b38c95d024e0017155e69b2f2c5",
+      "module": "pandas._libs.tslibs.parsing",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "bytes": 379904,
+      "sha256": "78acabe490934e615ca6fcc9b816abd9e7361af7f014058a2b741bd59fcaec6b",
+      "module": "pandas._libs.tslibs.period",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/period.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "bytes": 277504,
+      "sha256": "e13b0b69c40101b8ab38aefd3a1aa5b25477dc6478dbfc858acb92472aafbcf1",
+      "module": "pandas._libs.tslibs.strptime",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "bytes": 440832,
+      "sha256": "1ae76895c4a20d5fd0aa1eb5d06cad026b92dee6c45d616cb9347f9c2378ba23",
+      "module": "pandas._libs.tslibs.timedeltas",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "bytes": 482304,
+      "sha256": "f47f8e7617f4a9b2694321b261e44779a40e37828ec335ba2e2955fa7e8312c5",
+      "module": "pandas._libs.tslibs.timestamps",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "bytes": 203776,
+      "sha256": "412225f922bb2a8956eeadaf584b5e4698965765a56b65e6bb6d48a8f27f2037",
+      "module": "pandas._libs.tslibs.timezones",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "bytes": 229888,
+      "sha256": "8f423f6566086036021684b31b72f10bf64b5b4360d8c75ab583354343fc368f",
+      "module": "pandas._libs.tslibs.tzconversion",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "bytes": 180736,
+      "sha256": "b7273829df256984fe508b2488d17b81501a947f2b7749b6598088f0b343beb5",
+      "module": "pandas._libs.tslibs.vectorized",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "bytes": 322048,
+      "sha256": "602f72c2577321953e3b9577c9d091322bbbf763e886b478c1296d34b4e724ad",
+      "module": "pandas._libs.window.aggregations",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/window/aggregations.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "bytes": 154624,
+      "sha256": "e347bfe27acf8641e84ee33313a16372181e487efe56c09545df2a492b684c27",
+      "module": "pandas._libs.window.indexers",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "WORKFLOW_OBSERVED_MAC_EQUIVALENT",
+      "reason": "동일버전Mac의실제자료계산·5종내보내기·Streamlit Arrow표직렬화에서동명native모듈관찰. Windows실행증거아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas/_libs/window/indexers.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "pandas-2.3.3-cp312-cp312-win_amd64.whl",
+      "path": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "bytes": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "module": null,
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "classification": "STATIC_PE_DEPENDENCY",
+      "reason": "관찰모듈의PEimport의존성: pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+    },
+    {
+      "wheel": "charset_normalizer-3.4.4-cp312-cp312-win_amd64.whl",
+      "path": "charset_normalizer/md.cp312-win_amd64.pyd",
+      "bytes": 10752,
+      "sha256": "76a535e0953b48a2348b877236a5799cf1d01cb21422c7f17942f35367cb5c8f",
+      "module": "charset_normalizer.md",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/charset_normalizer/md.cp312-win_amd64.pyd"
+    },
+    {
+      "wheel": "charset_normalizer-3.4.4-cp312-cp312-win_amd64.whl",
+      "path": "charset_normalizer/md__mypyc.cp312-win_amd64.pyd",
+      "bytes": 126976,
+      "sha256": "0830c3ff6e6f8394a7df170f95fc10de65ab9f22b30f9d2383f0cc299b8df101",
+      "module": "charset_normalizer.md__mypyc",
+      "pe_imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python312.dll"
+      ],
+      "classification": "OPTIONAL_OR_NOT_OBSERVED",
+      "reason": "고정wheel에동봉되지만현재공공자료/표직렬화워크플로에서관찰하지않음.불필요확정아님.",
+      "install_path": "%LOCALAPPDATA%/EcoJeju/Candidate_B/venv_candidate_b/Lib/site-packages/charset_normalizer/md__mypyc.cp312-win_amd64.pyd"
+    }
+  ],
+  "external_runtime_dependencies": [
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/writers.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/tslib.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/testing.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/testing.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/testing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/testing.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/sparse.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/reshape.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/properties.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/properties.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/properties.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/properties.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/parsers.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/ops.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/missing.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/missing.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/missing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/missing.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/lib.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/json.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/join.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/interval.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/internals.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/indexing.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/indexing.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/indexing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/indexing.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/index.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashtable.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/hashing.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/groupby.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/arrays.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/arrays.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/arrays.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/arrays.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pandas/_libs/algos.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/_compute.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow.libs/msvcp140-173e0efa998dc33612e518408bfd190c.dll",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_python.dll",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow_compute.dll",
+      "dll": "dbghelp.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "ADVAPI32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "CRYPT32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "IPHLPAPI.DLL",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "SHELL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "Secur32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "USERENV.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "VERSION.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "WINHTTP.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "WININET.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "WS2_32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "dbghelp.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "ncrypt.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/arrow.dll",
+      "dll": "ole32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "pyarrow/lib.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "VCRUNTIME140_1.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-conio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-private-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy.libs/libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_common.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_common.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_common.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_common.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_common.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "VCRUNTIME140.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "dll": "python312.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "google/_upb/_message.pyd",
+      "dll": "KERNEL32.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "google/_upb/_message.pyd",
+      "dll": "msvcrt.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    },
+    {
+      "required_by": "google/_upb/_message.pyd",
+      "dll": "python3.dll",
+      "category": "PYTHON_OR_WINDOWS_RUNTIME_NOT_IN_36_WHEELS"
+    }
+  ],
+  "policy": "전체111개를필수실행/필수허용이라고단정하지않는다. pip정상wheel설치에는선택기능파일도포함된다. 실제Windows동적추적·운영자허용확인이필요하다. 개별바이너리삭제/정책우회/실행없음.",
+  "actual_api_calls": 0,
+  "evidence_origin": "RC6.1 정적 wheel 분석 재사용; requirements 바이트 동일"
+}

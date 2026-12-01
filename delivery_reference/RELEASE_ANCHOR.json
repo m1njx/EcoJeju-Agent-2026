@@ -1,0 +1,11 @@
+{
+  "candidate": "CANDIDATE_B_2_3",
+  "manifest_sha256": "5bfae6231e44fb8b4803bbd560e03b520e4fd25fd6388a8d60acd56855a969ac",
+  "zip_sha256": "1d22b3992d5f289be5570e8ff4baa4839147489b4d47c170769c7250fdb6ac2b",
+  "verifier_sha256": "a8be75c832e28f72416e56333c0534f544b9fbff4a37d7182a93760fdbba525e",
+  "launch_product_sha256": "f1b047d22fdcb23e215fe11814c819f187e504c4dcaea03a26fc22e46981a8a7",
+  "files": 115,
+  "zip_bytes": 1102417,
+  "actual_api_calls": 0,
+  "authenticity": "동봉 Manifest는 발행자 인증이 아닙니다. 별도 신뢰 경로의 외부 해시를 대조하세요."
+}

@@ -1,0 +1,71 @@
+{
+  "actual_fields": [
+    "dataCd",
+    "emdNm",
+    "etcCn",
+    "instlYmd",
+    "laCrdnt",
+    "loCrdnt",
+    "operTimeInfo",
+    "regDt",
+    "rnAdres"
+  ],
+  "api_requests_total": 2,
+  "approval_account_dashboard_checked": false,
+  "approval_user_reported": true,
+  "auth_status": "SUCCESS",
+  "collection_complete": true,
+  "completed_at": "2026-11-13T01:22:58.677442+00:00",
+  "daily_limit_user_reported": 10000,
+  "data_gate": "CANDIDATE_DATA",
+  "dataset_id": "15109194",
+  "effective_page_size": 100,
+  "endpoint": "https://apis.data.go.kr/6510000/recycleCenterService/getRecycleCenterList",
+  "independent_review": "PENDING_REVIEW",
+  "license": {
+    "@type": "CreativeWork",
+    "name": "이용허락범위 제한 없음",
+    "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+  },
+  "local_request_limit": 100,
+  "max_numOfRows_in_official_spec": null,
+  "numOfRows_basis": "공식 명세에 최대값 제한이 없어100 요청, 응답 numOfRows=100 확인",
+  "page_count": 2,
+  "provider": "제주특별자치도 제주시",
+  "raw_files": [
+    {
+      "absolute_path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "api_result_code": "00",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "format": "json",
+      "pageNo": 1,
+      "records": 100,
+      "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+      "size_bytes": 23904
+    },
+    {
+      "absolute_path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "api_result_code": "00",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "format": "json",
+      "pageNo": 2,
+      "records": 16,
+      "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+      "size_bytes": 3655
+    }
+  ],
+  "received_count": 116,
+  "reference_date": null,
+  "reference_date_note": "독립된 데이터기준일 필드 없음. regDt는 등록일시이며 취득시점과 구분.",
+  "secret_echo_rejected": false,
+  "snapshot_format": "원문 UTF-8 JSON 응답 바이트, 페이지별 개별 파일",
+  "source_created": "2022-12-07",
+  "source_metadata_modified": "2022-12-15",
+  "source_response_sanitization": "인증정보/민감 요청 메타데이터 없음 확인; 원문 바이트 변환 없음",
+  "source_url": "https://www.data.go.kr/data/15109194/openapi.do",
+  "started_at": "2026-11-13T01:22:57.428029+00:00",
+  "status": "ACQUIRED_COMPLETE",
+  "supplier_checksum": "NOT_OBSERVED",
+  "total_count": 116,
+  "unique_page_count": 2
+}

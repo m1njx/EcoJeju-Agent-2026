@@ -1,0 +1,46 @@
+{
+  "schema": "ecojeju.delivery/v1",
+  "files": [
+    {
+      "path": "EcoJeju_Agent_Candidate_B_payload.zip",
+      "bytes": 1102417,
+      "sha256": "1d22b3992d5f289be5570e8ff4baa4839147489b4d47c170769c7250fdb6ac2b"
+    },
+    {
+      "path": "RELEASE_ANCHOR.json",
+      "bytes": 591,
+      "sha256": "f2e7368df75df7ca24e71d2994a2439f48d00bea7f9cf99d584b35618e7b7940"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 8713,
+      "sha256": "e746d73fbb4e00a122229d8a1507b76b101b8b1b329dc37f000ed72cd0f85b6e"
+    },
+    {
+      "path": "Start_EcoJeju.cmd",
+      "bytes": 258,
+      "sha256": "e868a88c51b6f049037332168e0031240985f03520a318e63c690e73f6453bb1"
+    },
+    {
+      "path": "Start_EcoJeju.command",
+      "bytes": 80,
+      "sha256": "c85b604d394167dc7a8c6de333cb854a3340e042de27386d53e5f9a123c93ca5"
+    },
+    {
+      "path": "launch_product.py",
+      "bytes": 19472,
+      "sha256": "f1b047d22fdcb23e215fe11814c819f187e504c4dcaea03a26fc22e46981a8a7"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 26729,
+      "sha256": "a8be75c832e28f72416e56333c0534f544b9fbff4a37d7182a93760fdbba525e"
+    },
+    {
+      "path": "windows_launch.cmd",
+      "bytes": 1737,
+      "sha256": "aca1d9235f996a1a3a17af0ac7923605b33e3b7f2b74c7a32ffdd9aa99e931b6"
+    }
+  ],
+  "authenticity": "별도 신뢰 채널의 외부 ZIP SHA-256을 먼저 대조하세요."
+}

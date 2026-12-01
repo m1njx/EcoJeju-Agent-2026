@@ -1,0 +1,1440 @@
+{
+  "input_snapshot": {
+    "files": [
+      {
+        "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+        "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+        "size_bytes": 154374
+      },
+      {
+        "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+        "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+        "size_bytes": 29760
+      },
+      {
+        "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+        "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+        "size_bytes": 328837
+      },
+      {
+        "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+        "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+        "size_bytes": 23904
+      },
+      {
+        "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+        "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+        "size_bytes": 3655
+      },
+      {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+        "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e",
+        "size_bytes": 212753
+      },
+      {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+        "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302",
+        "size_bytes": 202003
+      },
+      {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+        "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143",
+        "size_bytes": 38268
+      },
+      {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/C_national.json",
+        "sha256": "d49d2301144975bf9b77e729839722793848692807219da79734c8e15450f880",
+        "size_bytes": 3202688
+      },
+      {
+        "path": "phase5_data_expansion/evidence/15056472_official_catalog_excerpt.json",
+        "sha256": "2e828858740844c3129930514143dc6e2c95aa35ab749e66224cc9cf4c0358be",
+        "size_bytes": 2998
+      },
+      {
+        "path": "phase5_data_expansion/evidence/3033254_official_catalog_excerpt.json",
+        "sha256": "1f4d4ec1fb5889405a48b8d1fb50fe1460d687d778375b2334427f3c35c804b8",
+        "size_bytes": 4714
+      },
+      {
+        "path": "phase5_data_expansion/recycling_api_recovery/evidence/official_catalog.json",
+        "sha256": "1c90a675d5d5ed39de5f428256af90e85d8240d2dcfbf254d3fb9167e7e83464",
+        "size_bytes": 1750
+      },
+      {
+        "path": "phase5_data_expansion/recycling_api_recovery/evidence/swagger.json",
+        "sha256": "238601b765e08e1bd10fdb51b21318153d2d29e994650da37df7b8760744e3c3",
+        "size_bytes": 6556
+      },
+      {
+        "path": "phase5_data_expansion/recycling_api_recovery/RAW_MANIFEST.json",
+        "sha256": "a7a2e2abd99f0ee31b8672c6c8208aa8f21ac11afca500f3a7f134840e155a93",
+        "size_bytes": 2664
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+        "sha256": "bf6e4518220f7ad475d5b01928a8ae6643742b273e368a581cd41cdd7827ed9c",
+        "size_bytes": 4355
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/PRIOR_THREE_FAILURES.md",
+        "sha256": "2e524754c3648e513d97b796adba18e6533f33edab9aa1a439a54f0b5e2751da",
+        "size_bytes": 2280
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/METRIC_LEVEL_READINESS.md",
+        "sha256": "ddecdf2709f1422450695c70c29cdfd86d1f8f29a8aa083229957a2166941a37",
+        "size_bytes": 7732
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/ISSUE_REGISTER.md",
+        "sha256": "9f7409e34dd9311ae456a3521f79519dc5ff716d4999554b74291843c1520950",
+        "size_bytes": 2040
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/MAIN_INTEGRATION_RECOMMENDATIONS.md",
+        "sha256": "1ecbcfd4cc1eb6d488f26076a7afca945f480c4a0296202a48bb4a90184ad7ec",
+        "size_bytes": 2482
+      },
+      {
+        "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/evidence/legacy34_actual.json",
+        "sha256": "ea6f1177cb81b1344d95aea4d9081fc14f6a03cbe3f15475fa6f40e3dfa3afb6",
+        "size_bytes": 20290
+      }
+    ],
+    "policy": "고정 대상 해시/크기 대조. 비대상 공유폴더 추가는 무결성 실패 아님.",
+    "raw_files": [
+      {
+        "dataset_id": "EXISTING",
+        "filename": "제주특별자치도 제주시_클린하우스_20251224.csv",
+        "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+        "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+        "size_bytes": 154374
+      },
+      {
+        "dataset_id": "15056472",
+        "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+        "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+        "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+        "size_bytes": 29760
+      },
+      {
+        "dataset_id": "3033254",
+        "filename": "jeju_admin_population_3033254_20261031.csv",
+        "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+        "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+        "size_bytes": 328837
+      },
+      {
+        "dataset_id": "15109194",
+        "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+        "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+        "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+        "size_bytes": 23904
+      },
+      {
+        "dataset_id": "15109194",
+        "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+        "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+        "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+        "size_bytes": 3655
+      }
+    ]
+  },
+  "registry": {
+    "actual_registry_modified": false,
+    "candidates": [
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "actual_registry_registered": false,
+        "data_gate": "CANDIDATE_DATA",
+        "dataset_id": "15056472",
+        "independent_qa_for_this_spec": "PENDING_REVIEW",
+        "license": {
+          "@type": "CreativeWork",
+          "name": "이용허락범위 제한 없음",
+          "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+        },
+        "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+        "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+        "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+        "processed_file": {
+          "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+          "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+        },
+        "prohibited_metrics": [
+          "ACCESSIBILITY",
+          "COORDINATE_MAP",
+          "DATE_TIMESERIES",
+          "EQUIVALENT_FACILITY_COMPARISON",
+          "FACILITY_SHORTAGE",
+          "LIVE_OPEN_STATUS",
+          "NATIONAL_POPULATION_COMPARISON",
+          "OPTIMAL_LOCATION",
+          "PER_1000"
+        ],
+        "provider": "제주특별자치도 서귀포시",
+        "raw_files": [
+          {
+            "dataset_id": "15056472",
+            "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+            "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+            "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+            "size_bytes": 29760
+          }
+        ],
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "required_validations": [
+          "고정원본SHA/크기",
+          "v2추적/가공해시",
+          "실제필드",
+          "품질플래그/누락차단",
+          "명시적시점·지역",
+          "신규적격성A~F/승인",
+          "독립QA/향후adapter E2E"
+        ],
+        "source_id": "portal:15056472:20240823:31b421793700",
+        "supported_metrics": [
+          "A_BY_REGION",
+          "A_TOTAL",
+          "SOURCE_PARALLEL"
+        ],
+        "temporal_regional_semantics": "2024기준/17행정지역",
+        "tool_types": [
+          "고정스냅샷조회",
+          "원문추적",
+          "등록행집계"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "actual_registry_registered": false,
+        "data_gate": "CANDIDATE_DATA",
+        "dataset_id": "15109194",
+        "independent_qa_for_this_spec": "PENDING_REVIEW",
+        "license": {
+          "@type": "CreativeWork",
+          "name": "이용허락범위 제한 없음",
+          "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+        },
+        "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+        "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+        "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+        "processed_file": {
+          "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+          "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+        },
+        "prohibited_metrics": [
+          "ACCESSIBILITY",
+          "COORDINATE_MAP",
+          "DATE_TIMESERIES",
+          "EQUIVALENT_FACILITY_COMPARISON",
+          "FACILITY_SHORTAGE",
+          "LIVE_OPEN_STATUS",
+          "NATIONAL_POPULATION_COMPARISON",
+          "OPTIMAL_LOCATION",
+          "PER_1000"
+        ],
+        "provider": "제주특별자치도 제주시",
+        "raw_files": [
+          {
+            "dataset_id": "15109194",
+            "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+            "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+            "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+            "size_bytes": 23904
+          },
+          {
+            "dataset_id": "15109194",
+            "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+            "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+            "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+            "size_bytes": 3655
+          }
+        ],
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "required_validations": [
+          "고정원본SHA/크기",
+          "v2추적/가공해시",
+          "실제필드",
+          "품질플래그/누락차단",
+          "명시적시점·지역",
+          "신규적격성A~F/승인",
+          "독립QA/향후adapter E2E"
+        ],
+        "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72",
+        "supported_metrics": [
+          "B_BY_REGION",
+          "B_HOURS",
+          "B_TOTAL"
+        ],
+        "temporal_regional_semantics": "API취득/등록/설치 분리;현재명칭108/미확정8",
+        "tool_types": [
+          "고정스냅샷조회",
+          "원문추적",
+          "등록행집계"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "actual_registry_registered": false,
+        "data_gate": "CANDIDATE_DATA",
+        "dataset_id": "3033254",
+        "independent_qa_for_this_spec": "PENDING_REVIEW",
+        "license": {
+          "@type": "CreativeWork",
+          "name": "이용허락범위 제한 없음",
+          "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+        },
+        "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+        "official_name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감",
+        "official_url": "https://www.data.go.kr/data/3033254/fileData.do",
+        "processed_file": {
+          "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+          "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143"
+        },
+        "prohibited_metrics": [
+          "ACCESSIBILITY",
+          "COORDINATE_MAP",
+          "DATE_TIMESERIES",
+          "EQUIVALENT_FACILITY_COMPARISON",
+          "FACILITY_SHORTAGE",
+          "LIVE_OPEN_STATUS",
+          "NATIONAL_POPULATION_COMPARISON",
+          "OPTIMAL_LOCATION",
+          "PER_1000"
+        ],
+        "provider": "행정안전부",
+        "raw_files": [
+          {
+            "dataset_id": "3033254",
+            "filename": "jeju_admin_population_3033254_20261031.csv",
+            "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+            "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+            "size_bytes": 328837
+          }
+        ],
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "required_validations": [
+          "고정원본SHA/크기",
+          "v2추적/가공해시",
+          "실제필드",
+          "품질플래그/누락차단",
+          "명시적시점·지역",
+          "신규적격성A~F/승인",
+          "독립QA/향후adapter E2E"
+        ],
+        "source_id": "portal:3033254:20261031:2131990dc79b",
+        "supported_metrics": [
+          "C_POPULATION"
+        ],
+        "temporal_regional_semantics": "2026-10-31행정기관별재고인구43;과거경계UNVERIFIED",
+        "tool_types": [
+          "고정스냅샷조회",
+          "원문추적",
+          "동일월인구표시"
+        ]
+      }
+    ],
+    "existing_GO": "15110514고정원본만 유지",
+    "metric_contracts": "METRIC_WHITELIST_PROPOSAL.json",
+    "new_data_gate": "CANDIDATE_DATA"
+  },
+  "seven_baseline_values": {
+    "A_BY_REGION": {
+      "regions": {
+        "남원읍": 40,
+        "대륜동": 26,
+        "대정읍": 43,
+        "대천동": 19,
+        "동홍동": 23,
+        "서홍동": 10,
+        "성산읍": 39,
+        "송산동": 11,
+        "안덕면": 49,
+        "영천동": 19,
+        "예래동": 13,
+        "정방동": 7,
+        "중문동": 24,
+        "중앙동": 3,
+        "천지동": 6,
+        "표선면": 43,
+        "효돈동": 13
+      },
+      "total": 388
+    },
+    "A_TOTAL": {
+      "registered_records": 388
+    },
+    "B_BY_REGION": {
+      "REVIEW_REQUIRED": 8,
+      "alias_applied": false,
+      "exact_current_name_regions": {
+        "건입동": 1,
+        "구좌읍": 9,
+        "노형동": 12,
+        "도두동": 2,
+        "봉개동": 1,
+        "삼도1동": 2,
+        "삼도2동": 2,
+        "삼양동": 3,
+        "아라동": 4,
+        "애월읍": 21,
+        "연동": 1,
+        "오라동": 3,
+        "외도동": 2,
+        "용담1동": 1,
+        "용담2동": 1,
+        "우도면": 1,
+        "이도1동": 1,
+        "이도2동": 5,
+        "이호동": 2,
+        "일도1동": 1,
+        "일도2동": 2,
+        "조천읍": 13,
+        "추자면": 2,
+        "한경면": 1,
+        "한림읍": 12,
+        "화북동": 3
+      },
+      "exact_records": 108,
+      "pending_source_records": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "total": 116
+    },
+    "B_HOURS": {
+      "live_open_inferred": false,
+      "original_text_frequency": {
+        "06시~22시": 9,
+        "06시~23시": 4,
+        "06시~24시": 26,
+        "07시~21시": 2,
+        "07시~22시": 67,
+        "07시~23시": 4,
+        "08시~21시": 1,
+        "24시간": 3
+      },
+      "total": 116
+    },
+    "B_TOTAL": {
+      "registered_records": 116,
+      "unique_dataCd": 116
+    },
+    "C_POPULATION": {
+      "city_totals": {
+        "서귀포시": 178151,
+        "제주시": 483966
+      },
+      "regions": 43,
+      "rows": [
+        {
+          "administrative_code": "5011025000",
+          "city": "제주시",
+          "current_female": 9678,
+          "current_male": 10245,
+          "current_total": 19923,
+          "reference_date": "2026-10-31",
+          "region": "한림읍",
+          "source_row": 3142
+        },
+        {
+          "administrative_code": "5011025300",
+          "city": "제주시",
+          "current_female": 18752,
+          "current_male": 19647,
+          "current_total": 38399,
+          "reference_date": "2026-10-31",
+          "region": "애월읍",
+          "source_row": 3143
+        },
+        {
+          "administrative_code": "5011025600",
+          "city": "제주시",
+          "current_female": 7171,
+          "current_male": 7589,
+          "current_total": 14760,
+          "reference_date": "2026-10-31",
+          "region": "구좌읍",
+          "source_row": 3144
+        },
+        {
+          "administrative_code": "5011025900",
+          "city": "제주시",
+          "current_female": 12803,
+          "current_male": 13120,
+          "current_total": 25923,
+          "reference_date": "2026-10-31",
+          "region": "조천읍",
+          "source_row": 3145
+        },
+        {
+          "administrative_code": "5011031000",
+          "city": "제주시",
+          "current_female": 4744,
+          "current_male": 4803,
+          "current_total": 9547,
+          "reference_date": "2026-10-31",
+          "region": "한경면",
+          "source_row": 3146
+        },
+        {
+          "administrative_code": "5011032000",
+          "city": "제주시",
+          "current_female": 651,
+          "current_male": 831,
+          "current_total": 1482,
+          "reference_date": "2026-10-31",
+          "region": "추자면",
+          "source_row": 3147
+        },
+        {
+          "administrative_code": "5011033000",
+          "city": "제주시",
+          "current_female": 685,
+          "current_male": 784,
+          "current_total": 1469,
+          "reference_date": "2026-10-31",
+          "region": "우도면",
+          "source_row": 3148
+        },
+        {
+          "administrative_code": "5011051000",
+          "city": "제주시",
+          "current_female": 967,
+          "current_male": 1073,
+          "current_total": 2040,
+          "reference_date": "2026-10-31",
+          "region": "일도1동",
+          "source_row": 3149
+        },
+        {
+          "administrative_code": "5011052000",
+          "city": "제주시",
+          "current_female": 15605,
+          "current_male": 14898,
+          "current_total": 30503,
+          "reference_date": "2026-10-31",
+          "region": "일도2동",
+          "source_row": 3150
+        },
+        {
+          "administrative_code": "5011053000",
+          "city": "제주시",
+          "current_female": 3807,
+          "current_male": 3697,
+          "current_total": 7504,
+          "reference_date": "2026-10-31",
+          "region": "이도1동",
+          "source_row": 3151
+        },
+        {
+          "administrative_code": "5011054000",
+          "city": "제주시",
+          "current_female": 23437,
+          "current_male": 21880,
+          "current_total": 45317,
+          "reference_date": "2026-10-31",
+          "region": "이도2동",
+          "source_row": 3152
+        },
+        {
+          "administrative_code": "5011055000",
+          "city": "제주시",
+          "current_female": 6390,
+          "current_male": 6142,
+          "current_total": 12532,
+          "reference_date": "2026-10-31",
+          "region": "삼도1동",
+          "source_row": 3153
+        },
+        {
+          "administrative_code": "5011056000",
+          "city": "제주시",
+          "current_female": 3620,
+          "current_male": 3865,
+          "current_total": 7485,
+          "reference_date": "2026-10-31",
+          "region": "삼도2동",
+          "source_row": 3154
+        },
+        {
+          "administrative_code": "5011057000",
+          "city": "제주시",
+          "current_female": 2988,
+          "current_male": 3253,
+          "current_total": 6241,
+          "reference_date": "2026-10-31",
+          "region": "용담1동",
+          "source_row": 3155
+        },
+        {
+          "administrative_code": "5011058000",
+          "city": "제주시",
+          "current_female": 6651,
+          "current_male": 6719,
+          "current_total": 13370,
+          "reference_date": "2026-10-31",
+          "region": "용담2동",
+          "source_row": 3156
+        },
+        {
+          "administrative_code": "5011059000",
+          "city": "제주시",
+          "current_female": 4074,
+          "current_male": 4199,
+          "current_total": 8273,
+          "reference_date": "2026-10-31",
+          "region": "건입동",
+          "source_row": 3157
+        },
+        {
+          "administrative_code": "5011060000",
+          "city": "제주시",
+          "current_female": 11623,
+          "current_male": 11427,
+          "current_total": 23050,
+          "reference_date": "2026-10-31",
+          "region": "화북동",
+          "source_row": 3158
+        },
+        {
+          "administrative_code": "5011061000",
+          "city": "제주시",
+          "current_female": 13313,
+          "current_male": 13258,
+          "current_total": 26571,
+          "reference_date": "2026-10-31",
+          "region": "삼양동",
+          "source_row": 3159
+        },
+        {
+          "administrative_code": "5011062000",
+          "city": "제주시",
+          "current_female": 2500,
+          "current_male": 2689,
+          "current_total": 5189,
+          "reference_date": "2026-10-31",
+          "region": "봉개동",
+          "source_row": 3160
+        },
+        {
+          "administrative_code": "5011063000",
+          "city": "제주시",
+          "current_female": 20960,
+          "current_male": 20259,
+          "current_total": 41219,
+          "reference_date": "2026-10-31",
+          "region": "아라동",
+          "source_row": 3161
+        },
+        {
+          "administrative_code": "5011064000",
+          "city": "제주시",
+          "current_female": 7979,
+          "current_male": 8121,
+          "current_total": 16100,
+          "reference_date": "2026-10-31",
+          "region": "오라동",
+          "source_row": 3162
+        },
+        {
+          "administrative_code": "5011065000",
+          "city": "제주시",
+          "current_female": 21716,
+          "current_male": 21124,
+          "current_total": 42840,
+          "reference_date": "2026-10-31",
+          "region": "연동",
+          "source_row": 3163
+        },
+        {
+          "administrative_code": "5011066000",
+          "city": "제주시",
+          "current_female": 27940,
+          "current_male": 26399,
+          "current_total": 54339,
+          "reference_date": "2026-10-31",
+          "region": "노형동",
+          "source_row": 3164
+        },
+        {
+          "administrative_code": "5011067000",
+          "city": "제주시",
+          "current_female": 11282,
+          "current_male": 11201,
+          "current_total": 22483,
+          "reference_date": "2026-10-31",
+          "region": "외도동",
+          "source_row": 3165
+        },
+        {
+          "administrative_code": "5011068000",
+          "city": "제주시",
+          "current_female": 2049,
+          "current_male": 2181,
+          "current_total": 4230,
+          "reference_date": "2026-10-31",
+          "region": "이호동",
+          "source_row": 3166
+        },
+        {
+          "administrative_code": "5011069000",
+          "city": "제주시",
+          "current_female": 1482,
+          "current_male": 1695,
+          "current_total": 3177,
+          "reference_date": "2026-10-31",
+          "region": "도두동",
+          "source_row": 3167
+        },
+        {
+          "administrative_code": "5013025000",
+          "city": "서귀포시",
+          "current_female": 11064,
+          "current_male": 10500,
+          "current_total": 21564,
+          "reference_date": "2026-10-31",
+          "region": "대정읍",
+          "source_row": 3168
+        },
+        {
+          "administrative_code": "5013025300",
+          "city": "서귀포시",
+          "current_female": 8436,
+          "current_male": 9051,
+          "current_total": 17487,
+          "reference_date": "2026-10-31",
+          "region": "남원읍",
+          "source_row": 3169
+        },
+        {
+          "administrative_code": "5013025900",
+          "city": "서귀포시",
+          "current_female": 6868,
+          "current_male": 7553,
+          "current_total": 14421,
+          "reference_date": "2026-10-31",
+          "region": "성산읍",
+          "source_row": 3170
+        },
+        {
+          "administrative_code": "5013031000",
+          "city": "서귀포시",
+          "current_female": 5922,
+          "current_male": 6281,
+          "current_total": 12203,
+          "reference_date": "2026-10-31",
+          "region": "안덕면",
+          "source_row": 3171
+        },
+        {
+          "administrative_code": "5013032000",
+          "city": "서귀포시",
+          "current_female": 6228,
+          "current_male": 6594,
+          "current_total": 12822,
+          "reference_date": "2026-10-31",
+          "region": "표선면",
+          "source_row": 3172
+        },
+        {
+          "administrative_code": "5013051000",
+          "city": "서귀포시",
+          "current_female": 1782,
+          "current_male": 1930,
+          "current_total": 3712,
+          "reference_date": "2026-10-31",
+          "region": "송산동",
+          "source_row": 3173
+        },
+        {
+          "administrative_code": "5013052000",
+          "city": "서귀포시",
+          "current_female": 1039,
+          "current_male": 990,
+          "current_total": 2029,
+          "reference_date": "2026-10-31",
+          "region": "정방동",
+          "source_row": 3174
+        },
+        {
+          "administrative_code": "5013053000",
+          "city": "서귀포시",
+          "current_female": 1524,
+          "current_male": 1332,
+          "current_total": 2856,
+          "reference_date": "2026-10-31",
+          "region": "중앙동",
+          "source_row": 3175
+        },
+        {
+          "administrative_code": "5013054000",
+          "city": "서귀포시",
+          "current_female": 1601,
+          "current_male": 1658,
+          "current_total": 3259,
+          "reference_date": "2026-10-31",
+          "region": "천지동",
+          "source_row": 3176
+        },
+        {
+          "administrative_code": "5013055000",
+          "city": "서귀포시",
+          "current_female": 2579,
+          "current_male": 2602,
+          "current_total": 5181,
+          "reference_date": "2026-10-31",
+          "region": "효돈동",
+          "source_row": 3177
+        },
+        {
+          "administrative_code": "5013056000",
+          "city": "서귀포시",
+          "current_female": 2431,
+          "current_male": 2542,
+          "current_total": 4973,
+          "reference_date": "2026-10-31",
+          "region": "영천동",
+          "source_row": 3178
+        },
+        {
+          "administrative_code": "5013057000",
+          "city": "서귀포시",
+          "current_female": 11540,
+          "current_male": 10860,
+          "current_total": 22400,
+          "reference_date": "2026-10-31",
+          "region": "동홍동",
+          "source_row": 3179
+        },
+        {
+          "administrative_code": "5013058000",
+          "city": "서귀포시",
+          "current_female": 5509,
+          "current_male": 5414,
+          "current_total": 10923,
+          "reference_date": "2026-10-31",
+          "region": "서홍동",
+          "source_row": 3180
+        },
+        {
+          "administrative_code": "5013059000",
+          "city": "서귀포시",
+          "current_female": 7317,
+          "current_male": 7399,
+          "current_total": 14716,
+          "reference_date": "2026-10-31",
+          "region": "대륜동",
+          "source_row": 3181
+        },
+        {
+          "administrative_code": "5013060000",
+          "city": "서귀포시",
+          "current_female": 6834,
+          "current_male": 7035,
+          "current_total": 13869,
+          "reference_date": "2026-10-31",
+          "region": "대천동",
+          "source_row": 3182
+        },
+        {
+          "administrative_code": "5013061000",
+          "city": "서귀포시",
+          "current_female": 5941,
+          "current_male": 6072,
+          "current_total": 12013,
+          "reference_date": "2026-10-31",
+          "region": "중문동",
+          "source_row": 3183
+        },
+        {
+          "administrative_code": "5013062000",
+          "city": "서귀포시",
+          "current_female": 1787,
+          "current_male": 1936,
+          "current_total": 3723,
+          "reference_date": "2026-10-31",
+          "region": "예래동",
+          "source_row": 3184
+        }
+      ]
+    },
+    "SOURCE_PARALLEL": {
+      "comparison_type": "PARALLEL_DISPLAY_ONLY",
+      "series": [
+        {
+          "city": "제주시",
+          "date": "2025-12-24",
+          "date_type": "등록 일시",
+          "registered_records": 1294,
+          "source": "EXISTING"
+        },
+        {
+          "city": "서귀포시",
+          "date": "2024-08-23",
+          "date_type": "데이터기준일자",
+          "registered_records": 388,
+          "source": "A"
+        }
+      ],
+      "sum_or_rank_allowed": false
+    }
+  },
+  "whitelist": {
+    "metrics": [
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "읍면동",
+          "데이터기준일자"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "시설이 부족한 서귀포시 동은?",
+        "formula": "GROUP BY 원문 읍면동, COUNT(*) ; 합계388",
+        "metric_id": "A_BY_REGION",
+        "permitted_question": "서귀포시 읍면동별 등록행 분포는?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "A": [
+            "원문결측/중복0",
+            "좌표없음",
+            "현장운영/고유물리시설미검증"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "2024-08-23 데이터기준일",
+        "region_scope": "서귀포시17읍면동",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "17개 원문 읍면동의 등록행 기술통계이며 시설 부족도를 뜻하지 않습니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15056472",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+            "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+              "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+            },
+            "provider": "제주특별자치도 서귀포시",
+            "raw_files": [
+              {
+                "dataset_id": "15056472",
+                "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+                "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+                "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+                "size_bytes": 29760
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15056472:20240823:31b421793700"
+          }
+        ],
+        "title": "서귀포시 읍면동별 등록 현황",
+        "tools": [
+          "OFFLINE_GROUP_OR_DISPLAY"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "읍면동",
+          "데이터기준일자"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "현재 운영 중인 시설은 몇 개인가요?",
+        "formula": "COUNT(원본 등록행)=388",
+        "metric_id": "A_TOTAL",
+        "permitted_question": "서귀포시 공개 자료에는 몇 건이 등록되어 있나요?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "A": [
+            "원문결측/중복0",
+            "좌표없음",
+            "현장운영/고유물리시설미검증"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "2024-08-23 데이터기준일",
+        "region_scope": "서귀포시17읍면동",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "2024-08-23 자료의 등록행 수이며 운영시설 수를 뜻하지 않습니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15056472",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+            "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+              "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+            },
+            "provider": "제주특별자치도 서귀포시",
+            "raw_files": [
+              {
+                "dataset_id": "15056472",
+                "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+                "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+                "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+                "size_bytes": 29760
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15056472:20240823:31b421793700"
+          }
+        ],
+        "title": "서귀포시 전체 등록 건수",
+        "tools": [
+          "OFFLINE_COUNT"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "emdNm",
+          "region_audit.mapping_status",
+          "region_audit.normalized_region"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "연 동8건을 연동으로 확정한 지역 순위는?",
+        "formula": "EXACT_CURRENT_NAME_ONLY108건 GROUP BY normalized_region ; 나머지8건 REVIEW_REQUIRED 별도 ; 합116",
+        "metric_id": "B_BY_REGION",
+        "permitted_question": "센터 등록자료의 명칭 일치 분포와 확인 대기는?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "B": [
+            "좌표2검토/116전체BLOCKED_CRS",
+            "별칭8REVIEW_REQUIRED",
+            "전체DATE_SEMANTICS_UNVERIFIED/순서검토1",
+            "etcCn정보없음116"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "고정 API 취득시점; 과거경계 미확인",
+        "region_scope": "제주시 현재명칭26지역 및 미확정버킷",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "108건은 현재 명칭 일치,8건은 별칭 확인 대기입니다. 연동 확정합산은 하지 않습니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15109194",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+            "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+              "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+            },
+            "provider": "제주특별자치도 제주시",
+            "raw_files": [
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+                "size_bytes": 23904
+              },
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+                "size_bytes": 3655
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72"
+          }
+        ],
+        "title": "재활용도움센터 현재 명칭 일치 지역별 분포",
+        "tools": [
+          "OFFLINE_GROUP_OR_DISPLAY"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "operTimeInfo"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "지금 문을 연 센터는?",
+        "formula": "GROUP BY 운영시간 원문, COUNT(*) ; 8종,24시간3건,합116",
+        "metric_id": "B_HOURS",
+        "permitted_question": "기록된 운영시간 표기는 어떻게 분포하나요?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "B": [
+            "좌표2검토/116전체BLOCKED_CRS",
+            "별칭8REVIEW_REQUIRED",
+            "전체DATE_SEMANTICS_UNVERIFIED/순서검토1",
+            "etcCn정보없음116"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "고정 API 스냅샷; 실제 현재영업 아님",
+        "region_scope": "제주시 목록",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "기록된 운영시간입니다. 요일·공휴일·임시휴무·현재 개방은 확인하지 못했습니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15109194",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+            "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+              "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+            },
+            "provider": "제주특별자치도 제주시",
+            "raw_files": [
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+                "size_bytes": 23904
+              },
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+                "size_bytes": 3655
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72"
+          }
+        ],
+        "title": "센터 운영시간 원문 빈도",
+        "tools": [
+          "OFFLINE_GROUP_OR_DISPLAY"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "dataCd",
+          "body.totalCount",
+          "body.pageNo"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "지금 이용 가능한 센터는 몇 개인가요?",
+        "formula": "성공2페이지100+16=116 ; dataCd고유116",
+        "metric_id": "B_TOTAL",
+        "permitted_question": "이 고정 API 스냅샷의 등록 건수는?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "B": [
+            "좌표2검토/116전체BLOCKED_CRS",
+            "별칭8REVIEW_REQUIRED",
+            "전체DATE_SEMANTICS_UNVERIFIED/순서검토1",
+            "etcCn정보없음116"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "2026-11-13T01:22:57~58 UTC 취득",
+        "region_scope": "제주시 제공 API 목록",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "고정 응답의 등록116건입니다. 현재 운영시설 전수는 보증하지 않습니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15109194",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+            "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+              "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+            },
+            "provider": "제주특별자치도 제주시",
+            "raw_files": [
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+                "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+                "size_bytes": 23904
+              },
+              {
+                "dataset_id": "15109194",
+                "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+                "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+                "size_bytes": 3655
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72"
+          }
+        ],
+        "title": "재활용도움센터 전체 등록 건수",
+        "tools": [
+          "OFFLINE_COUNT"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "행정기관코드",
+          "기준연월",
+          "시군구명",
+          "읍면동명",
+          "전체 당월인구수",
+          "당월 남자인구수",
+          "당월 여자인구수"
+        ],
+        "comparison_type": "INDEPENDENT_DATA_STATUS",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "관광객과 외국인까지 포함한 실제 수요는?",
+        "formula": "전국 원본에서 시도=제주특별자치도 AND 시군구 IN(제주시,서귀포시)43행 ; 전체 당월인구수 원값 정수표시 ; 시별 SUM",
+        "metric_id": "C_POPULATION",
+        "permitted_question": "2026년10월말 제주 읍면동별 주민등록인구는?",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "C": [
+            "현재제주43정상",
+            "과거경계미검증",
+            "전국명칭사전미검증으로제주범위한정"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "2026-10-31",
+        "region_scope": "제주시26/서귀포시17행정동",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "외국인을 제외한 주민등록인구입니다. 증감 수치·관광객·생활인구와 구분합니다.",
+        "row_unit": "당월주민등록인구(명)",
+        "source_refs": [
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "3033254",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감",
+            "official_url": "https://www.data.go.kr/data/3033254/fileData.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+              "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143"
+            },
+            "provider": "행정안전부",
+            "raw_files": [
+              {
+                "dataset_id": "3033254",
+                "filename": "jeju_admin_population_3033254_20261031.csv",
+                "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+                "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+                "size_bytes": 328837
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:3033254:20261031:2131990dc79b"
+          }
+        ],
+        "title": "읍면동별 주민등록인구 현황",
+        "tools": [
+          "OFFLINE_GROUP_OR_DISPLAY"
+        ]
+      },
+      {
+        "MAIN_INTEGRATION_READY": false,
+        "applicable_columns": [
+          "읍면동 명",
+          "등록 일시",
+          "읍면동",
+          "데이터기준일자"
+        ],
+        "comparison_type": "PARALLEL_DISPLAY",
+        "exclusion_or_hold": "문제행삭제 없음. B지역만108건정확명칭+8건별도버킷. 원본/가공해시·필수근거·플래그누락시계산거부",
+        "forbidden_question": "동일 기준 시설 공급이 더 좋은 도시는?",
+        "formula": "출처별 독립 COUNT:기존1294/A388 ; 합산/순위/우열 금지",
+        "metric_id": "SOURCE_PARALLEL",
+        "permitted_question": "두 도시의 서로 다른 출처 등록현황을 나란히 보여 주세요.",
+        "production_adapter_verified": false,
+        "quality_flags": {
+          "A": [
+            "원문결측/중복0",
+            "좌표없음",
+            "현장운영/고유물리시설미검증"
+          ],
+          "EXISTING": [
+            "등록행1294보존",
+            "완전중복초과3",
+            "단지명결측4/한림1"
+          ]
+        },
+        "readiness": "CANDIDATE_READY_FOR_QA",
+        "reference_time": "기존2025-12-24 등록일 / A2024-08-23 기준일",
+        "region_scope": "서로 다른 제주시26/서귀포시17지역",
+        "required_evidence": {
+          "flag_contract": "별칭8행버킷·전체지도/시계열/비율차단",
+          "official_provenance": "고정 공식 JSON-LD/Swagger",
+          "processed_snapshot": "phase5_data_expansion/quality_remediation/processed/v2",
+          "qa_verdict": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+          "raw_snapshot": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+          "schema": "고정 v2 original 필드",
+          "snapshot_semantics": "등록행/당월 주민등록인구, 동일성·현장운영 미보증"
+        },
+        "required_user_notice": "서로 다른 시점과 수록 기준의 등록행을 병렬 표시합니다. 동등 비교가 아닙니다.",
+        "row_unit": "출처별등록레코드(건)",
+        "source_refs": [
+          {
+            "note": "승인 기존 원본 읽기만; 새 후보등록 아님",
+            "processed_file": null,
+            "raw_files": [
+              {
+                "dataset_id": "EXISTING",
+                "filename": "제주특별자치도 제주시_클린하우스_20251224.csv",
+                "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+                "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+                "size_bytes": 154374
+              }
+            ],
+            "source_id": "portal:15110514:20251224:1ae1ab16de12"
+          },
+          {
+            "MAIN_INTEGRATION_READY": false,
+            "actual_registry_registered": false,
+            "data_gate": "CANDIDATE_DATA",
+            "dataset_id": "15056472",
+            "license": {
+              "@type": "CreativeWork",
+              "name": "이용허락범위 제한 없음",
+              "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+            },
+            "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+            "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+            "processed_file": {
+              "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+              "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+            },
+            "provider": "제주특별자치도 서귀포시",
+            "raw_files": [
+              {
+                "dataset_id": "15056472",
+                "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+                "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+                "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+                "size_bytes": 29760
+              }
+            ],
+            "readiness": "CANDIDATE_READY_FOR_QA",
+            "source_id": "portal:15056472:20240823:31b421793700"
+          }
+        ],
+        "title": "제주시/서귀포시 등록현황 병렬 표시",
+        "tools": [
+          "OFFLINE_GROUP_OR_DISPLAY"
+        ]
+      }
+    ],
+    "production_integration": false,
+    "runtime_authorization": false,
+    "status": "CANDIDATE_READY_FOR_QA",
+    "version": "PHASE5-L-1"
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "schema": "ecojeju.package/v1",
+  "candidate": "CANDIDATE_B",
+  "hash_algorithm": "sha256",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 153,
+      "sha256": "50c9d98f502b78683f59022cfe924fda7cb0b38e2ebae2e633405baab0f8c469"
+    },
+    {
+      "path": "DATA_LICENSE_REGISTER.json",
+      "bytes": 15962,
+      "sha256": "45233287509897757c5e86dfb950a722ee9be306c58beb86a7278bf4642093d7"
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "bytes": 1755,
+      "sha256": "912e87f265ce939dd74777eb2c6ca19b7200977513b08f738f086cee8b6972db"
+    },
+    {
+      "path": "EVALUATION_API_KEY_GUIDE.md",
+      "bytes": 2460,
+      "sha256": "453ad699f3b03218e2b89932d0492a9ecfa20a0fdfdae5a3d1d90535014b4da2"
+    },
+    {
+      "path": "LICENSE_AUDIT.md",
+      "bytes": 834,
+      "sha256": "369c27f7def774004a0056684d438ff53e2130df05e1c02c640b8055fb6d4703"
+    },
+    {
+      "path": "METRIC_WHITELIST.json",
+      "bytes": 26323,
+      "sha256": "8af1a6678b43863215e9d5b12f08536c537cf665dd6d7f8435da7ff30078a9d7"
+    },
+    {
+      "path": "MODEL_AND_API.md",
+      "bytes": 2298,
+      "sha256": "b28d93ebd76fef82cb88fe8bb544890e6cb68d154940a2889e37d5a0c51e0616"
+    },
+    {
+      "path": "PACKAGE_PATH_MAP.json",
+      "bytes": 513,
+      "sha256": "249677b8e5d9ceb3c8c4dc94b6ca81f8dffb06326eb35b4b8554d2534b06943b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 815,
+      "sha256": "54afab8216d8139523a7bc4dad032e5d696eddfebea4a5b4fd4aa214c72a5bb9"
+    },
+    {
+      "path": "SOURCE_REGISTRY.json",
+      "bytes": 7540,
+      "sha256": "d385b5289fcf288a431eee0f6c3a572ec3f3e6dd606055fde2719a952a1a0936"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 6049,
+      "sha256": "536551ad390f40228d202f237fb583a1c2cdc5fda29d53dd2f5e259664b56fab"
+    },
+    {
+      "path": "WINDOWS_DEPENDENCIES.md",
+      "bytes": 29050,
+      "sha256": "d40bf3479c8f42859f9de8e5781d3adfc85e84b9e979e3d0a45587f690d373cd"
+    },
+    {
+      "path": "WINDOWS_EXTENSION_INVENTORY.json",
+      "bytes": 186079,
+      "sha256": "484b933578ba4bfea2017d1034bb6599e3076ecce8c72ae45bdcf18e66a19bae"
+    },
+    {
+      "path": "data_governance/dacon_reply_20261112/DACON_REPLY_USER_PROVIDED.txt",
+      "bytes": 786,
+      "sha256": "79552bbb151c9d8091753ba9a9b34347d46d7ea72d4df8d5d126f98125bec989"
+    },
+    {
+      "path": "data_governance/dacon_reply_20261112/DATA_PROVENANCE_MANIFEST_APPROVED.json",
+      "bytes": 8559,
+      "sha256": "5f195e00b2c229d3037594bb70bcb70d0e9db0da9cc364191f0289906d7a7b9d"
+    },
+    {
+      "path": "data_governance/dacon_reply_20261112/reply_evidence.json",
+      "bytes": 866,
+      "sha256": "b75879eeabad7f0bdf48bf987744a5cbc6a30a1d97c9fc7452a810195b8903f1"
+    },
+    {
+      "path": "development_policy/DATA_APPROVAL_CURRENT.json",
+      "bytes": 2618,
+      "sha256": "7681685b1061eef3755c6830f90ec50f220ee33edafd5f2273f71e9e797cbc9a"
+    },
+    {
+      "path": "offline_policy.py",
+      "bytes": 56,
+      "sha256": "0bd8e14297a7e6176f9c88b030596e4f356a937abda17cabd4af995021dab671"
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+      "bytes": 328837,
+      "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f"
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "bytes": 23904,
+      "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12"
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "bytes": 3655,
+      "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c"
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+      "bytes": 29760,
+      "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a"
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "bytes": 154374,
+      "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+      "bytes": 4355,
+      "sha256": "bf6e4518220f7ad475d5b01928a8ae6643742b273e368a581cd41cdd7827ed9c"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/ISSUE_REGISTER.md",
+      "bytes": 2040,
+      "sha256": "9f7409e34dd9311ae456a3521f79519dc5ff716d4999554b74291843c1520950"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/MAIN_INTEGRATION_RECOMMENDATIONS.md",
+      "bytes": 2482,
+      "sha256": "1ecbcfd4cc1eb6d488f26076a7afca945f480c4a0296202a48bb4a90184ad7ec"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/METRIC_LEVEL_READINESS.md",
+      "bytes": 7732,
+      "sha256": "ddecdf2709f1422450695c70c29cdfd86d1f8f29a8aa083229957a2166941a37"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/PRIOR_THREE_FAILURES.md",
+      "bytes": 2280,
+      "sha256": "2e524754c3648e513d97b796adba18e6533f33edab9aa1a439a54f0b5e2751da"
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/evidence/legacy34_actual.json",
+      "bytes": 20290,
+      "sha256": "ea6f1177cb81b1344d95aea4d9081fc14f6a03cbe3f15475fa6f40e3dfa3afb6"
+    },
+    {
+      "path": "phase0/final/DATA_PROVENANCE_MANIFEST_HANDOFF.json",
+      "bytes": 9246,
+      "sha256": "0b735c597ca57512b7fe7f2929874e6b42e390aa2932e5d605a4a827b396d5e0"
+    },
+    {
+      "path": "phase1p/ecojeju/__init__.py",
+      "bytes": 91,
+      "sha256": "481e504b6c84e54aea8e013518df8ff87c7b3e8fd483f9d2be65a11aed60c802"
+    },
+    {
+      "path": "phase1p/ecojeju/__main__.py",
+      "bytes": 1707,
+      "sha256": "65ce0f702ae605e39a6b0b468fa13a6bc12794efc5d9dd0fd9efc51fc28eb418"
+    },
+    {
+      "path": "phase1p/ecojeju/engine.py",
+      "bytes": 20998,
+      "sha256": "59c48d182705a56077959d165550e65f9353f0520a53a1312aea4356db42becf"
+    },
+    {
+      "path": "phase1p/ecojeju/jeju.py",
+      "bytes": 2730,
+      "sha256": "f35e9e44815b54bc3d66a0501c9c99885d034176aa64e97f962f2a2ec53ec792"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/__init__.py",
+      "bytes": 97,
+      "sha256": "28c6dae6d0068fe8d93a895701498ed4c3855af25c4fac107e805d193d2dcd1d"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/completion.py",
+      "bytes": 16233,
+      "sha256": "b1ecaf20d2d5b51bf2aed3424ba1296ba967109ada47bdba7e1c076a59a3f08d"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/contracts.py",
+      "bytes": 2823,
+      "sha256": "9cd7f6be1f068f4cb6810f12ed2f2bbec2f2f2bfd4388bfe994eb7997f65622b"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/factory.py",
+      "bytes": 619,
+      "sha256": "daf9b8f791854bf97928080626d91d1940b329f4af4216a24465e247ae3d3a2d"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/interpreter.py",
+      "bytes": 7286,
+      "sha256": "0070217e0dad673fc0e545602ec4ce2f68e1fd77f772568562566f7ba25646ff"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/metrics.py",
+      "bytes": 4241,
+      "sha256": "0a6705ea194dcf3efb6d980bba44c6c86e22173feba563d6c36db785be7ddd82"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/providers.py",
+      "bytes": 23033,
+      "sha256": "ad6e76ec896e41f211b9fd336d8c0be8ae775f3db7627e50139334db568022dd"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/registry_trust.py",
+      "bytes": 1341,
+      "sha256": "3aefefb123cbfe662802c37c833f785ece8110db592f2fe05ab87124a9c7b5f1"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/runtime.py",
+      "bytes": 19116,
+      "sha256": "556a8e14f731e8b970762381362c847789a1dede5d0b381a99d486f3eb9eddbb"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/tools.py",
+      "bytes": 7663,
+      "sha256": "8186dbc2efef412a83b94167ede4df1882f180f13e890d329a104312a51bbadc"
+    },
+    {
+      "path": "phase2p/ecojeju_agent/validation.py",
+      "bytes": 5529,
+      "sha256": "adf58500c2d4c9ee9f610c7fe4d42018e3cdade4744f44bb49300d0b35c0e391"
+    },
+    {
+      "path": "phase3p/.streamlit/config.toml",
+      "bytes": 1545,
+      "sha256": "a07967cf17d420c5400fee6ec0cbd39519ce6078fb243a7609f02411d2e9b9a0"
+    },
+    {
+      "path": "phase3p/__init__.py",
+      "bytes": 80,
+      "sha256": "9a887c80eaf4cae1b2646da2bf9946f37d86bb7915f5e25c65b34e7b8464523d"
+    },
+    {
+      "path": "phase3p/app.py",
+      "bytes": 278,
+      "sha256": "7805e5a22b5781749d32be7ae5721fba3cd32b856caa4fa8ff1e7571d3650a16"
+    },
+    {
+      "path": "phase3p/design/__init__.py",
+      "bytes": 85,
+      "sha256": "14766ef71bf7e9cc4fbf2979dca138244e4057807a24f35c50cf2f2226ba5480"
+    },
+    {
+      "path": "phase3p/design/atlas.css",
+      "bytes": 3427,
+      "sha256": "f6ea0570667f7a6b34d0fb62c7c08b7b70e30db801d3bf5d4fb8ef379e7c1a00"
+    },
+    {
+      "path": "phase3p/design/atlas.py",
+      "bytes": 2352,
+      "sha256": "95f5c76b83e34919c0abc735f16f2b041502fae09b7c45db71ba4d5d76ed64f8"
+    },
+    {
+      "path": "phase3p/design/atlas_tokens.json",
+      "bytes": 1463,
+      "sha256": "7afb66ee2ace000cc10ccdff1dc868ec94d43da0d2b3afeea0a652fd1ebd4b31"
+    },
+    {
+      "path": "phase3p/design/charts.py",
+      "bytes": 2803,
+      "sha256": "e0be4caca4c0f1f549fe10b4d4780148dbcf5e47bebc64f9f26557aa912e5694"
+    },
+    {
+      "path": "phase3p/design/citrus_tokens.json",
+      "bytes": 1292,
+      "sha256": "da7bb0cfdb66e85efdd8436008e760583767be53e8dd5024bd30d95dbe8d48ae"
+    },
+    {
+      "path": "phase3p/design/editor.py",
+      "bytes": 1569,
+      "sha256": "7412a84f95afabfb9c3140484a898844184818d8b77f14072fd8569f2e982932"
+    },
+    {
+      "path": "phase3p/design/forest.css",
+      "bytes": 12883,
+      "sha256": "de3f866309a12324bd8d80ef0697074db17e37ebd126e531ebe3cc5d0963879a"
+    },
+    {
+      "path": "phase3p/design/forest.py",
+      "bytes": 2816,
+      "sha256": "56d0778fc4790baa196c33e8015ee2cc3f4448bc163ecff4eda289f062212197"
+    },
+    {
+      "path": "phase3p/design/forest_tokens.json",
+      "bytes": 1232,
+      "sha256": "da1ef669ae1af5900bcfd8d04896826d6980a5a649a2d7d7858eb094ca525cc0"
+    },
+    {
+      "path": "phase3p/design/multi_view.py",
+      "bytes": 11878,
+      "sha256": "068e4e42ea8014a5848cf874d6f0f492393bcd9f66ac8a93032bec9129bc6974"
+    },
+    {
+      "path": "phase3p/design/presentation.py",
+      "bytes": 2240,
+      "sha256": "3fac7af0f1f4bee7fd8119bd61d178d7a4f117b97b2d5692df3dc8e9f187e5e3"
+    },
+    {
+      "path": "phase3p/design/product_results.css",
+      "bytes": 2325,
+      "sha256": "e1231f1ea8402fcce2a67562cad1c5ad47479efcc9425b5855423f71bb79c5f6"
+    },
+    {
+      "path": "phase3p/design/product_results.py",
+      "bytes": 13588,
+      "sha256": "7a2414aa82f657558c8a40a314e9eaad421db1244cbeea9e43f555b9ead88416"
+    },
+    {
+      "path": "phase3p/design/view.py",
+      "bytes": 24247,
+      "sha256": "32642092ec84e875a89c44a30bdf6b5623e7486341d9e7ad41ac31063508218d"
+    },
+    {
+      "path": "phase3p/multi_service.py",
+      "bytes": 21309,
+      "sha256": "5cd3301c561b07e5f76c3b64c7dea599b9e97728ac57db4379183b95f3cbe880"
+    },
+    {
+      "path": "phase3p/product_app.py",
+      "bytes": 16816,
+      "sha256": "88b60c8cacbf29afa097f72d12af0369caf7d017a3916a55438fad517c00f76f"
+    },
+    {
+      "path": "phase3p/product_credentials.py",
+      "bytes": 4549,
+      "sha256": "7f3aec5e33f0498a8885936b6251a03aec65b0de850fe4529ced164ec4b45fac"
+    },
+    {
+      "path": "phase3p/product_editor.py",
+      "bytes": 3279,
+      "sha256": "ed26dfd42be6f6e8d10cb2ab551993b0104b379ac173dd983a13939c683eb93b"
+    },
+    {
+      "path": "phase3p/product_experience.py",
+      "bytes": 22315,
+      "sha256": "0b7dd6f8b06cd9c6622dd66db74d34cef48bbd29fd5a376050df3e3025445894"
+    },
+    {
+      "path": "phase3p/product_policy.py",
+      "bytes": 3618,
+      "sha256": "367dbb3c00521aa37e57759a3e8694c35221484eed9b973e13541699f299d6a4"
+    },
+    {
+      "path": "phase3p/product_session.py",
+      "bytes": 20511,
+      "sha256": "5e6f43351a96690078a92bff8f7d1998f2d8986fb063f979e644688c9061e240"
+    },
+    {
+      "path": "phase3p/product_submission.py",
+      "bytes": 3242,
+      "sha256": "14bdda2b49a8b1b9beca6120460918b2d94dec46eec3513f47b75a05f41a8431"
+    },
+    {
+      "path": "phase3p/provider_runtime.py",
+      "bytes": 12593,
+      "sha256": "b9a319e9ed900a5dde41f721fdf417e084650f1d48c03ec6863c5ce8e223db13"
+    },
+    {
+      "path": "phase3p/service.py",
+      "bytes": 14584,
+      "sha256": "c3c34290efd2871d412eda9d2330740872e6958905223572211a110005b15364"
+    },
+    {
+      "path": "phase3p/service_router.py",
+      "bytes": 2071,
+      "sha256": "845264241726c5495f3199dc0714a48f92a46059f291c5c15b4eeeef43260817"
+    },
+    {
+      "path": "phase3p/static/citrus/citrus_hallasan.svg",
+      "bytes": 2529,
+      "sha256": "2ff082a399125835581d384f718ac8da21332a156babd4dcfabdf7f87a58383b"
+    },
+    {
+      "path": "phase3p/static/citrus/citrus_mark.svg",
+      "bytes": 409,
+      "sha256": "b5c4505086476708c2f2c1945ba2333dd96d39692817a5df13331283d5cb2738"
+    },
+    {
+      "path": "phase3p/static/citrus/citrus_sidebar.svg",
+      "bytes": 765,
+      "sha256": "9df4ab9ce10aaf62f4bc6a101bbeb79e04296fab688224b7bbd149c237e88cb4"
+    },
+    {
+      "path": "phase3p/static/citrus/citrus_sidebar_product.svg",
+      "bytes": 2076,
+      "sha256": "6fe11fcf10226532d81cc878d1e369ca58b8604111fc175e2400b04fd86d22ee"
+    },
+    {
+      "path": "phase3p/static/fonts/SUIT-LICENSE.txt",
+      "bytes": 4380,
+      "sha256": "30d101ee3c35ef629d622d933d261a27b2f60223e0a3b0f36791e569c2b9daa9"
+    },
+    {
+      "path": "phase3p/static/fonts/SUIT-Regular.woff2",
+      "bytes": 167672,
+      "sha256": "7a1971b4e54d6d797f105f2d8ad2fc5f5d6fd532195f582d74f4403177e83185"
+    },
+    {
+      "path": "phase3p/static/fonts/SUIT-SemiBold.woff2",
+      "bytes": 171164,
+      "sha256": "a0ea79e549e2ef42930d16c9c5b40600132a7f3661fe0e26a84a20c2c8d182a0"
+    },
+    {
+      "path": "phase3p/static/fonts/SUITE-LICENSE.txt",
+      "bytes": 4382,
+      "sha256": "4511d445dd33512b573bcb7bea8a690538f46c04f3e72f002fdad7987c8286fa"
+    },
+    {
+      "path": "phase3p/static/fonts/SUITE-SemiBold.woff2",
+      "bytes": 145700,
+      "sha256": "df96bd67192bc813f95e85f0bd97ea7cce321c2b321203e0c1a9cd7e44128154"
+    },
+    {
+      "path": "phase3p/static/forest/atlas-mark.svg",
+      "bytes": 334,
+      "sha256": "2b09c7d895b8f783dd0ac3f03f0e932769976ede1b74d6a9f1a1206a92374435"
+    },
+    {
+      "path": "phase3p/static/forest/basalt-seal.svg",
+      "bytes": 412,
+      "sha256": "7cdcc9f39011cde342489926ea52e20cce35c6d7e85451f18fb8079594f7ff6b"
+    },
+    {
+      "path": "phase3p/static/forest/coastal-rule.svg",
+      "bytes": 561,
+      "sha256": "ec2e0f1af3de06655585d3142a78bb89baf4d739c43b6e0afe671ed103e1669b"
+    },
+    {
+      "path": "phase3p/static/forest/terrain-ribbon.svg",
+      "bytes": 712,
+      "sha256": "d840afde01afd758a4cad1324d8258a42519f1e74995eb256730d11ca083fb38"
+    },
+    {
+      "path": "phase4p/approval.py",
+      "bytes": 10670,
+      "sha256": "4745e068563477244c6757b3cce191aba5a1aa32364fedf5ed17375ee6122925"
+    },
+    {
+      "path": "phase4p/evaluation.py",
+      "bytes": 8478,
+      "sha256": "c36030fb24e297a9739a061ead8abc4a9685b6bf1b9be91fc364c4634bf0e81e"
+    },
+    {
+      "path": "phase4p/local_environment/__init__.py",
+      "bytes": 113,
+      "sha256": "ad3a3992dcd1722f2d4a4d45948e5e54e60cb1266d4ce6745360855639df8e0e"
+    },
+    {
+      "path": "phase4p/local_environment/config.py",
+      "bytes": 4470,
+      "sha256": "5dfa296e25a3ba3addfdbc81024ee85827dfb63c06c21f6b742a6df45172d054"
+    },
+    {
+      "path": "phase5_data_expansion/evidence/15056472_official_catalog_excerpt.json",
+      "bytes": 2998,
+      "sha256": "2e828858740844c3129930514143dc6e2c95aa35ab749e66224cc9cf4c0358be"
+    },
+    {
+      "path": "phase5_data_expansion/evidence/3033254_official_catalog_excerpt.json",
+      "bytes": 4714,
+      "sha256": "1f4d4ec1fb5889405a48b8d1fb50fe1460d687d778375b2334427f3c35c804b8"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/INPUT_SNAPSHOT.json",
+      "bytes": 6227,
+      "sha256": "172e4002c0b47e42dbf084310c999362c4b6a331a94c0ea7669f1fe8c6cf0e0a"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/METRIC_WHITELIST_PROPOSAL.json",
+      "bytes": 26323,
+      "sha256": "8af1a6678b43863215e9d5b12f08536c537cf665dd6d7f8435da7ff30078a9d7"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/SOURCE_REGISTRY_CANDIDATES.json",
+      "bytes": 7540,
+      "sha256": "d385b5289fcf288a431eee0f6c3a572ec3f3e6dd606055fde2719a952a1a0936"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/scripts/TRUSTED_CONTRACT.json",
+      "bytes": 57649,
+      "sha256": "4b9cb193b4cf9d12fe6cb8409ebc418bdbe6e9a72a3a2e616fa912e3fa13c4b8"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/scripts/integrity.py",
+      "bytes": 6873,
+      "sha256": "4326f43305392372c12d928ff51ebbdc99fb3f9bc7d8cae947a90e80a7c51a7b"
+    },
+    {
+      "path": "phase5_data_expansion/limited_scope_readiness/scripts/metrics.py",
+      "bytes": 9289,
+      "sha256": "bc79bf40d26cb8998bdf17712481291537e1ec227cba1b649000436938518cc0"
+    },
+    {
+      "path": "phase5_data_expansion/main_integration_candidate/candidate.py",
+      "bytes": 21728,
+      "sha256": "f1e402154b26b27b4478baedf252b8a53482a69ef7f6d083883d7f2c9569d26d"
+    },
+    {
+      "path": "phase5_data_expansion/main_integration_candidate/oracle.py",
+      "bytes": 2931,
+      "sha256": "44e7861f5cbf571c2cbe0f9c51178bbdc5591c8c011b9c86a51e2e46b760de36"
+    },
+    {
+      "path": "phase5_data_expansion/main_integration_candidate/query_contract.py",
+      "bytes": 30206,
+      "sha256": "c8d2f23cda3ac137a63dc4b2524bae7e5f64307c3ffa4179ed063bad7375896b"
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/RAW_SNAPSHOT_MANIFEST.json",
+      "bytes": 1936,
+      "sha256": "1068d699005c202fec89d59808f2e24971ded2e54075f1ff5c039a8743124c84"
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+      "bytes": 212753,
+      "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+      "bytes": 202003,
+      "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+      "bytes": 38268,
+      "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143"
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/C_national.json",
+      "bytes": 3202688,
+      "sha256": "d49d2301144975bf9b77e729839722793848692807219da79734c8e15450f880"
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/RAW_MANIFEST.json",
+      "bytes": 2664,
+      "sha256": "a7a2e2abd99f0ee31b8672c6c8208aa8f21ac11afca500f3a7f134840e155a93"
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/evidence/official_catalog.json",
+      "bytes": 1750,
+      "sha256": "1c90a675d5d5ed39de5f428256af90e85d8240d2dcfbf254d3fb9167e7e83464"
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/evidence/swagger.json",
+      "bytes": 6556,
+      "sha256": "238601b765e08e1bd10fdb51b21318153d2d29e994650da37df7b8760744e3c3"
+    },
+    {
+      "path": "requirements-direct.txt",
+      "bytes": 32,
+      "sha256": "db7fd69e3b5559e6caa081a409e56cfc51d4d6fcb2e1570a7eaadd6833b70258"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 608,
+      "sha256": "b0145cedd06f9dfae50f67d2e203b38a0dba68eb2d05af0ca415553049b6f514"
+    },
+    {
+      "path": "run_offline.py",
+      "bytes": 298,
+      "sha256": "049a83cb0efdc79099bd25733aab051648a06040c0f8f9e8e44f789e69b8c2db"
+    },
+    {
+      "path": "verify_rc2.py",
+      "bytes": 19909,
+      "sha256": "94015255e9a08c18fb0cb90476f1d90e866fc3329d5a5cda83e26bdedda40851"
+    }
+  ]
+}

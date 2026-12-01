@@ -1,0 +1,142 @@
+{
+  "files": [
+    {
+      "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+      "size_bytes": 154374
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+      "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+      "size_bytes": 29760
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+      "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+      "size_bytes": 328837
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+      "size_bytes": 23904
+    },
+    {
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+      "size_bytes": 3655
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+      "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e",
+      "size_bytes": 212753
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+      "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302",
+      "size_bytes": 202003
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+      "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143",
+      "size_bytes": 38268
+    },
+    {
+      "path": "phase5_data_expansion/quality_remediation/processed/v2/C_national.json",
+      "sha256": "d49d2301144975bf9b77e729839722793848692807219da79734c8e15450f880",
+      "size_bytes": 3202688
+    },
+    {
+      "path": "phase5_data_expansion/evidence/15056472_official_catalog_excerpt.json",
+      "sha256": "2e828858740844c3129930514143dc6e2c95aa35ab749e66224cc9cf4c0358be",
+      "size_bytes": 2998
+    },
+    {
+      "path": "phase5_data_expansion/evidence/3033254_official_catalog_excerpt.json",
+      "sha256": "1f4d4ec1fb5889405a48b8d1fb50fe1460d687d778375b2334427f3c35c804b8",
+      "size_bytes": 4714
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/evidence/official_catalog.json",
+      "sha256": "1c90a675d5d5ed39de5f428256af90e85d8240d2dcfbf254d3fb9167e7e83464",
+      "size_bytes": 1750
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/evidence/swagger.json",
+      "sha256": "238601b765e08e1bd10fdb51b21318153d2d29e994650da37df7b8760744e3c3",
+      "size_bytes": 6556
+    },
+    {
+      "path": "phase5_data_expansion/recycling_api_recovery/RAW_MANIFEST.json",
+      "sha256": "a7a2e2abd99f0ee31b8672c6c8208aa8f21ac11afca500f3a7f134840e155a93",
+      "size_bytes": 2664
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/FINAL_AUDIT_REPORT.md",
+      "sha256": "bf6e4518220f7ad475d5b01928a8ae6643742b273e368a581cd41cdd7827ed9c",
+      "size_bytes": 4355
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/PRIOR_THREE_FAILURES.md",
+      "sha256": "2e524754c3648e513d97b796adba18e6533f33edab9aa1a439a54f0b5e2751da",
+      "size_bytes": 2280
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/METRIC_LEVEL_READINESS.md",
+      "sha256": "ddecdf2709f1422450695c70c29cdfd86d1f8f29a8aa083229957a2166941a37",
+      "size_bytes": 7732
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/ISSUE_REGISTER.md",
+      "sha256": "9f7409e34dd9311ae456a3521f79519dc5ff716d4999554b74291843c1520950",
+      "size_bytes": 2040
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/MAIN_INTEGRATION_RECOMMENDATIONS.md",
+      "sha256": "1ecbcfd4cc1eb6d488f26076a7afca945f480c4a0296202a48bb4a90184ad7ec",
+      "size_bytes": 2482
+    },
+    {
+      "path": "phase0/codex_qa/reviews/phase5_data_quality_final_audit/evidence/legacy34_actual.json",
+      "sha256": "ea6f1177cb81b1344d95aea4d9081fc14f6a03cbe3f15475fa6f40e3dfa3afb6",
+      "size_bytes": 20290
+    }
+  ],
+  "policy": "고정 대상 해시/크기 대조. 비대상 공유폴더 추가는 무결성 실패 아님.",
+  "raw_files": [
+    {
+      "dataset_id": "EXISTING",
+      "filename": "제주특별자치도 제주시_클린하우스_20251224.csv",
+      "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+      "size_bytes": 154374
+    },
+    {
+      "dataset_id": "15056472",
+      "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+      "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+      "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+      "size_bytes": 29760
+    },
+    {
+      "dataset_id": "3033254",
+      "filename": "jeju_admin_population_3033254_20261031.csv",
+      "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+      "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+      "size_bytes": 328837
+    },
+    {
+      "dataset_id": "15109194",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+      "size_bytes": 23904
+    },
+    {
+      "dataset_id": "15109194",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+      "size_bytes": 3655
+    }
+  ]
+}

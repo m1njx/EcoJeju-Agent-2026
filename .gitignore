@@ -10,3 +10,9 @@ Evaluation_Key/
 __pycache__/
 *.pyc
 .DS_Store
+
+!/submission/EcoJeju_Agent_Final_Proposal.pdf
+*.sqlite
+*.sqlite3
+*.db
+*.log

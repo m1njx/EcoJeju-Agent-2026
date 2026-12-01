@@ -1,0 +1,62 @@
+# JEJU DATA ATLAS: 프로젝트 로컬 테마. 기존 서버/통계 설정 보존.
+[theme]
+base = "light"
+primaryColor = "#287458"
+backgroundColor = "#F7F8F1"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#263B33"
+borderColor = "#718278"
+dataframeBorderColor = "#DDE6DE"
+dataframeHeaderBackgroundColor = "#EAF2EC"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+font = "SUIT, sans-serif"
+headingFont = "SUITE, SUIT, sans-serif"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["2rem", "1.5rem", "1.25rem"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+showWidgetBorder = true
+# 공식 Streamlit 1.54 상태 색상. 반투명 기본값 대신 명시적 불투명 배경.
+greenTextColor = "#155332"
+greenBackgroundColor = "#E1F0E4"
+yellowTextColor = "#694617"
+yellowBackgroundColor = "#F5EDE0"
+blueTextColor = "#164761"
+blueBackgroundColor = "#E8F0F5"
+redTextColor = "#842C35"
+redBackgroundColor = "#F9E9EA"
+
+[[theme.fontFaces]]
+family = "SUIT"
+url = "app/static/fonts/SUIT-Regular.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SUIT"
+url = "app/static/fonts/SUIT-SemiBold.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SUITE"
+url = "app/static/fonts/SUITE-SemiBold.woff2"
+weight = "600"
+style = "normal"
+
+[server]
+enableStaticServing = true
+address = "127.0.0.1"
+port = 8513
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme.sidebar]
+backgroundColor = "#E9F1E7"
+secondaryBackgroundColor = "#F7F8F1"
+textColor = "#263B33"
+primaryColor = "#287458"

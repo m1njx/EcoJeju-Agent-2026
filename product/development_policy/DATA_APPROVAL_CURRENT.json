@@ -1,0 +1,65 @@
+{
+  "official_data_gate": "GO",
+  "approved_core_datasets": 1,
+  "approved_source_ids": [
+    "portal:15110514:20251224:1ae1ab16de12"
+  ],
+  "gates_AF": {
+    "A": {
+      "condition": "공식 출처 확인",
+      "status": "PASS",
+      "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+      "prior_status": "PASS",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/official_link_evidence.json"
+      ]
+    },
+    "B": {
+      "condition": "허용된 방식의 데이터 확보",
+      "status": "PASS",
+      "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+      "prior_status": "PASS",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/acquisition"
+      ]
+    },
+    "C": {
+      "condition": "파일 무결성 및 파싱 검증",
+      "status": "PASS",
+      "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+      "prior_status": "PASS",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/input"
+      ]
+    },
+    "D": {
+      "condition": "이용조건과 제출 범위 확인",
+      "status": "PASS",
+      "basis": "사용자 전달 운영진 답변 1·2·3: LINK 원출처 인정, 같은 기관 최신판 사용, 공개 CSV ZIP 선택 포함. 공개 포털 제한 없는 이용조건 재확인.",
+      "prior_status": "UNKNOWN",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/official_link_evidence.json#/contest"
+      ]
+    },
+    "E": {
+      "condition": "실제 분석에 필요한 컬럼 존재",
+      "status": "PASS",
+      "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+      "prior_status": "PASS",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/input/columns"
+      ]
+    },
+    "F": {
+      "condition": "실제 데이터 기반 분석 재현 성공",
+      "status": "PASS",
+      "basis": "기존 handoff A~F 검증 재사용 및 이번 source/hash/검산 확인",
+      "prior_status": "PASS",
+      "prior_evidence": [
+        "phase0/codex/phase07/handoff_validation/manual_validation_results.json#/questions"
+      ]
+    }
+  },
+  "scope": "제주시 portal15110514/20251224/SHA 고정 CSV의 제한된 등록 현황·수량 기록·품질 분석",
+  "rc2_packaging_note": "런타임 필드만 추출한 상대 경로 view. 원본 승인 범위는 기존 CSV1종이며 신규3종 GO를 의미하지 않는다."
+}

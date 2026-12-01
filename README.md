@@ -11,7 +11,7 @@
 
 제주의 생활폐기물 배출시설과 관련 공개데이터를 자연어 질문으로 살펴보고, 계산 결과와 출처·기준 시점을 함께 확인할 수 있도록 개발한 데이터 분석 에이전트입니다.
 
-> **이 저장소는 개인 보관을 위한 비공개 코드 사본입니다.** 대회 제출용 실행 ZIP과 동일한 완성 패키지가 아닙니다. 데이터, 데이터 레지스트리, 평가용 설정, 오프라인 wheelhouse 및 일부 배포 구성은 포함되어 있지 않으므로 이 저장소만으로 설치·실행할 수 있다고 보장하지 않습니다.
+> **이 저장소는 개인 보관을 위한 비공개 코드 사본입니다.** 대회 제출용 실행 ZIP과 동일한 완성 패키지가 아닙니다. 실행용 데이터, 평가용 설정, 오프라인 wheelhouse 및 일부 배포 구성은 로컬 원본에 보관하므로 이 저장소만으로 설치·실행할 수 있다고 보장하지 않습니다.
 
 [개발 과정과 검증 이력](docs/DEVELOPMENT_HISTORY.md)에서 Phase 0부터 최종 제출 준비까지의 주요 결정, 실패, 수정 및 검증 범위를 확인할 수 있습니다.
 
@@ -26,7 +26,7 @@
 | 결과 | 수치·출처·기준일·Trace 및 5종 다운로드 |
 | 저장소 상태 | 데이터와 일부 배포 구성요소를 제외한 **비공개 보관 사본** |
 
-**문서 바로가기** · [개발 이력](docs/DEVELOPMENT_HISTORY.md) · [아키텍처](docs/ARCHITECTURE.md) · [데이터 출처](docs/DATA_SOURCES.md) · [검증 범위](docs/VALIDATION.md) · [로드맵](docs/ROADMAP.md)
+**문서 바로가기** · [개발 이력](docs/DEVELOPMENT_HISTORY.md) · [아키텍처](docs/ARCHITECTURE.md) · [데이터 출처](docs/DATA_SOURCES.md) · [검증 범위](docs/VALIDATION.md) · [로드맵](docs/ROADMAP.md) · [최종 보관 안내](docs/ARCHIVE_INDEX.md)
 
 ---
 
@@ -100,7 +100,9 @@ product/
   phase5_data_expansion/      다중 자료 분석 관련 선별 코드
   requirements*.txt           기존 의존성 명세
   run_offline.py              기존 실행 진입점의 선별 사본
-delivery_reference/           Windows/macOS 런처·검증기 참고 사본
+delivery_reference/           Windows/macOS 런처·검증기·설치 명세
+submission/                   최종 기획 PDF와 결과 설명자료
+archive/                      단계별 보고서·선별 테스트·정리 기록
 docs/                       아키텍처·데이터·검증·로드맵·개발 이력
 assets/ecojeju-banner.svg   프로젝트 소개 배너
 ```

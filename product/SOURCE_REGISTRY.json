@@ -1,0 +1,199 @@
+{
+  "actual_registry_modified": false,
+  "candidates": [
+    {
+      "MAIN_INTEGRATION_READY": false,
+      "actual_registry_registered": false,
+      "data_gate": "CANDIDATE_DATA",
+      "dataset_id": "15056472",
+      "independent_qa_for_this_spec": "PENDING_REVIEW",
+      "license": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+      "official_name": "제주특별자치도 서귀포시_클린하우스현황",
+      "official_url": "https://www.data.go.kr/data/15056472/fileData.do",
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/A_seogwipo.json",
+        "sha256": "4b8c98c162eafc5bb9ea8a23289158dff14e9ce7d932861b429bfe592121562e"
+      },
+      "prohibited_metrics": [
+        "ACCESSIBILITY",
+        "COORDINATE_MAP",
+        "DATE_TIMESERIES",
+        "EQUIVALENT_FACILITY_COMPARISON",
+        "FACILITY_SHORTAGE",
+        "LIVE_OPEN_STATUS",
+        "NATIONAL_POPULATION_COMPARISON",
+        "OPTIMAL_LOCATION",
+        "PER_1000"
+      ],
+      "provider": "제주특별자치도 서귀포시",
+      "raw_files": [
+        {
+          "dataset_id": "15056472",
+          "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+          "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+          "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+          "size_bytes": 29760
+        }
+      ],
+      "readiness": "CANDIDATE_READY_FOR_QA",
+      "required_validations": [
+        "고정원본SHA/크기",
+        "v2추적/가공해시",
+        "실제필드",
+        "품질플래그/누락차단",
+        "명시적시점·지역",
+        "신규적격성A~F/승인",
+        "독립QA/향후adapter E2E"
+      ],
+      "source_id": "portal:15056472:20240823:31b421793700",
+      "supported_metrics": [
+        "A_BY_REGION",
+        "A_TOTAL",
+        "SOURCE_PARALLEL"
+      ],
+      "temporal_regional_semantics": "2024기준/17행정지역",
+      "tool_types": [
+        "고정스냅샷조회",
+        "원문추적",
+        "등록행집계"
+      ]
+    },
+    {
+      "MAIN_INTEGRATION_READY": false,
+      "actual_registry_registered": false,
+      "data_gate": "CANDIDATE_DATA",
+      "dataset_id": "15109194",
+      "independent_qa_for_this_spec": "PENDING_REVIEW",
+      "license": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+      "official_name": "제주특별자치도 제주시_재활용도움센터 조회 서비스",
+      "official_url": "https://www.data.go.kr/data/15109194/openapi.do",
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/B_recycling.json",
+        "sha256": "b8c72b10d4a66877af397048bac5c0b2b814de33d9ccf332a6bb48420c55f302"
+      },
+      "prohibited_metrics": [
+        "ACCESSIBILITY",
+        "COORDINATE_MAP",
+        "DATE_TIMESERIES",
+        "EQUIVALENT_FACILITY_COMPARISON",
+        "FACILITY_SHORTAGE",
+        "LIVE_OPEN_STATUS",
+        "NATIONAL_POPULATION_COMPARISON",
+        "OPTIMAL_LOCATION",
+        "PER_1000"
+      ],
+      "provider": "제주특별자치도 제주시",
+      "raw_files": [
+        {
+          "dataset_id": "15109194",
+          "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+          "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+          "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+          "size_bytes": 23904
+        },
+        {
+          "dataset_id": "15109194",
+          "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+          "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+          "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+          "size_bytes": 3655
+        }
+      ],
+      "readiness": "CANDIDATE_READY_FOR_QA",
+      "required_validations": [
+        "고정원본SHA/크기",
+        "v2추적/가공해시",
+        "실제필드",
+        "품질플래그/누락차단",
+        "명시적시점·지역",
+        "신규적격성A~F/승인",
+        "독립QA/향후adapter E2E"
+      ],
+      "source_id": "portal:15109194:20261113T012257Z:b5055d970bce-f8363c636d72",
+      "supported_metrics": [
+        "B_BY_REGION",
+        "B_HOURS",
+        "B_TOTAL"
+      ],
+      "temporal_regional_semantics": "API취득/등록/설치 분리;현재명칭108/미확정8",
+      "tool_types": [
+        "고정스냅샷조회",
+        "원문추적",
+        "등록행집계"
+      ]
+    },
+    {
+      "MAIN_INTEGRATION_READY": false,
+      "actual_registry_registered": false,
+      "data_gate": "CANDIDATE_DATA",
+      "dataset_id": "3033254",
+      "independent_qa_for_this_spec": "PENDING_REVIEW",
+      "license": {
+        "@type": "CreativeWork",
+        "name": "이용허락범위 제한 없음",
+        "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do"
+      },
+      "missing_outlier_policy": "원문보존·삭제/0치환없음·별칭8건확정적용금지·좌표/날짜차단",
+      "official_name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감",
+      "official_url": "https://www.data.go.kr/data/3033254/fileData.do",
+      "processed_file": {
+        "path": "phase5_data_expansion/quality_remediation/processed/v2/C_jeju.json",
+        "sha256": "ed28ec5f50bebb767604a4675a7cd72fd6fc37c96dc81d8ad3951908ebf06143"
+      },
+      "prohibited_metrics": [
+        "ACCESSIBILITY",
+        "COORDINATE_MAP",
+        "DATE_TIMESERIES",
+        "EQUIVALENT_FACILITY_COMPARISON",
+        "FACILITY_SHORTAGE",
+        "LIVE_OPEN_STATUS",
+        "NATIONAL_POPULATION_COMPARISON",
+        "OPTIMAL_LOCATION",
+        "PER_1000"
+      ],
+      "provider": "행정안전부",
+      "raw_files": [
+        {
+          "dataset_id": "3033254",
+          "filename": "jeju_admin_population_3033254_20261031.csv",
+          "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+          "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+          "size_bytes": 328837
+        }
+      ],
+      "readiness": "CANDIDATE_READY_FOR_QA",
+      "required_validations": [
+        "고정원본SHA/크기",
+        "v2추적/가공해시",
+        "실제필드",
+        "품질플래그/누락차단",
+        "명시적시점·지역",
+        "신규적격성A~F/승인",
+        "독립QA/향후adapter E2E"
+      ],
+      "source_id": "portal:3033254:20261031:2131990dc79b",
+      "supported_metrics": [
+        "C_POPULATION"
+      ],
+      "temporal_regional_semantics": "2026-10-31행정기관별재고인구43;과거경계UNVERIFIED",
+      "tool_types": [
+        "고정스냅샷조회",
+        "원문추적",
+        "동일월인구표시"
+      ]
+    }
+  ],
+  "existing_GO": "15110514고정원본만 유지",
+  "metric_contracts": "METRIC_WHITELIST_PROPOSAL.json",
+  "new_data_gate": "CANDIDATE_DATA"
+}

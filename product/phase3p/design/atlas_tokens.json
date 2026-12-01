@@ -1,0 +1,88 @@
+{
+  "concept": "JEJU DATA ATLAS",
+  "color": {
+    "brand-primary": "#173B30",
+    "brand-secondary": "#27775E",
+    "accent": "#A65317",
+    "background": "#F5F6F2",
+    "surface": "#FFFFFF",
+    "text-primary": "#252E2B",
+    "text-secondary": "#52635B",
+    "border": "#DDE6DE",
+    "control-border": "#718278",
+    "success": "#216448",
+    "warning": "#855214",
+    "error": "#A32F35",
+    "focus": "#125A9C",
+    "accent-soft": "#F7EBDD",
+    "success-soft": "#EAF2EC",
+    "error-soft": "#F9ECEB"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "radius": {
+    "input": 8,
+    "button": 8,
+    "panel": 12
+  },
+  "layout": {
+    "maxWidth": 1184,
+    "desktopPadding": 40,
+    "tabletPadding": 24,
+    "mobilePadding": 20,
+    "breakpointTablet": 768,
+    "breakpointDesktop": 1100
+  },
+  "type": {
+    "display": [
+      40,
+      1.25,
+      600
+    ],
+    "h1": [
+      32,
+      1.35,
+      600
+    ],
+    "h2": [
+      24,
+      1.4,
+      600
+    ],
+    "h3": [
+      20,
+      1.45,
+      600
+    ],
+    "body": [
+      16,
+      1.65,
+      400
+    ],
+    "caption": [
+      14,
+      1.5,
+      400
+    ],
+    "numeric": [
+      32,
+      1.2,
+      600
+    ]
+  },
+  "font": {
+    "heading": "SUITE",
+    "body": "SUIT",
+    "fallback": "Apple SD Gothic Neo, Malgun Gothic, sans-serif",
+    "numericFeatures": "tabular-nums lining-nums"
+  },
+  "motion": "없음; 상태는 native spinner/status에 위임"
+}

@@ -1,0 +1,66 @@
+{
+  "brand": "ECOJEJU / JEJU DATA ATLAS",
+  "colors": {
+    "primary": "#173D32",
+    "secondary": "#28755C",
+    "accent": "#A65020",
+    "background": "#F3F5F0",
+    "surface": "#FFFFFF",
+    "text": "#20342C",
+    "muted": "#53665B",
+    "separator": "#D9E2D8",
+    "control": "#718477",
+    "focus": "#195EA2",
+    "inverseFocus": "#DCE8D7",
+    "error": "#A02F37",
+    "warningSurface": "#F5EDE0",
+    "warningText": "#84511E",
+    "sourceSurface": "#E4ECE0"
+  },
+  "type": {
+    "brand": 25,
+    "initialHeading": 27,
+    "resultHeading": 29,
+    "mobileHeading": 25,
+    "body": 16,
+    "caption": 14,
+    "secondaryLabel": 13,
+    "technicalLabel": 12,
+    "number": 36
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48
+  ],
+  "layout": {
+    "rail": 248,
+    "wideRail": 270,
+    "contentPadding": 36,
+    "mobilePadding": 20,
+    "maxContent": 1660,
+    "mobileBreakpoint": 680,
+    "tabletBreakpoint": 900
+  },
+  "radius": {
+    "surface": 12,
+    "controls": 8,
+    "barEnd": 3
+  },
+  "touch": {
+    "minimumCustomControl": 44,
+    "desktopPrimary": 46,
+    "mobilePrimary": 48
+  },
+  "fonts": {
+    "heading": "SUITE 600",
+    "ui": "SUIT 400 / 600",
+    "fontBytes": 484536
+  }
+}

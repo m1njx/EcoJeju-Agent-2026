@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "dataset_id": "EXISTING",
+      "filename": "제주특별자치도 제주시_클린하우스_20251224.csv",
+      "path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+      "size_bytes": 154374
+    },
+    {
+      "dataset_id": "15056472",
+      "filename": "seogwipo_cleanhouse_15056472_20240823.csv",
+      "path": "phase0/codex/phase07/quarantine/seogwipo_cleanhouse_15056472_20240823.csv",
+      "sha256": "31b42179370085d517eba0f7d69073f71293b46ddfe77e5214b09d919c59d17a",
+      "size_bytes": 29760
+    },
+    {
+      "dataset_id": "3033254",
+      "filename": "jeju_admin_population_3033254_20261031.csv",
+      "path": "phase0/codex/phase07/quarantine/jeju_admin_population_3033254_20261031.csv",
+      "sha256": "2131990dc79b09dc4281f6d64564f9b4825f1d55982728adaf30209e899bdd1f",
+      "size_bytes": 328837
+    },
+    {
+      "dataset_id": "15109194",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0001.json",
+      "sha256": "b5055d970bceb6dc4e3a199ae980e0674a3522da5d9e1e647405fddfb1d7fc12",
+      "size_bytes": 23904
+    },
+    {
+      "dataset_id": "15109194",
+      "filename": "jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "path": "phase0/codex/phase07/quarantine/jejusi_recycling_center_15109194_20261113T012257Z_page0002.json",
+      "sha256": "f8363c636d723c6711eaa354a31d8c7360946072922de9af31d42bc81d05578c",
+      "size_bytes": 3655
+    }
+  ],
+  "policy": "대상5파일 해시 변경/누락 즉시 FAIL. 비대상 파일 추가는 별도 관찰이며 실패로 간주하지 않음.",
+  "snapshot_id": "PHASE5-QUALITY-V2-FROZEN"
+}

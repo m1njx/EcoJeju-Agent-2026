@@ -1,0 +1,12 @@
+{
+  "schema": "ecojeju.package-path-map/v1",
+  "entries": [
+    {
+      "original_path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "package_path": "phase0/codex/phase07/quarantine/제주특별자치도 제주시_클린하우스_20251224.csv",
+      "bytes": 154374,
+      "sha256": "1ae1ab16de1274580791f6f67c99e614ee0b0291af858172da5617e75ba9693c",
+      "data_bytes_changed": false
+    }
+  ]
+}
